@@ -17,7 +17,7 @@ export default function TestimonialsCTA() {
         type="button"
         className="group inline-flex items-center gap-2.5 rounded-xl bg-[#223329] px-7 py-3.5 font-avenir text-xs font-medium text-[#F2EFE9] shadow-md transition-colors hover:bg-[#1C2E22] sm:text-sm"
       >
-        <span>Work with Syma</span>
+        <span>Work with Dr Syma</span>
 
         <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
       </button>

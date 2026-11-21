@@ -22,19 +22,18 @@ export default function AssessmentHero() {
             <div className="absolute inset-0 -z-10 bg-[#f5efe2]/40" />
 
             <Container>
-                <div className="text-center">
-                    <p className="mb-2 font-avenir text-[12px] font-medium leading-[1.2] tracking-[2px] text-center uppercase text-[#263d35] sm:text-[16px] sm:tracking-[2.5px] md:text-[22px] md:leading-[76.97px] md:tracking-[3px]">
+                <div className="text-center max-w-2xl mx-auto">
+                    {/* <p className="mb-2 font-avenir text-[12px] font-medium leading-[1.2] tracking-[2px] text-center uppercase text-[#263d35] sm:text-[16px] sm:tracking-[2.5px] md:text-[22px] md:leading-[76.97px] md:tracking-[3px]">
                         self reflection assestments
-                    </p>
+                    </p> */}
 
-                    <h1 className="font-cormorant text-[32px] font-semibold leading-[1.05] tracking-normal text-center capitalize text-[#24372f] sm:text-[48px] md:text-[64px] lg:text-[80px] lg:leading-[84px]">
-                        Self-Reflection Tools For Deeper Insight
+                    <h1 className="font-cormorant text-3xl text-[#1c2e22] font-semibold leading-[1.05] capitalize sm:text-5xl lg:text-[80px] lg:leading-21 xl:text-[94px] xl:leading-[84px]">
+                        Tools For Deeper Insight
                     </h1>
 
-                    <p className="mx-auto mt-3 max-w-xl font-avenir text-[14px] font-normal leading-[1.6] tracking-normal text-center text-[#465149] sm:text-[18px] sm:leading-[1.5] md:text-[22px] md:leading-[1.5] lg:text-[25px] lg:leading-[36px]">
-                        These brief, thoughtful assessments are designed to help you gain
-                        clarity, understand your patterns and take the next step in your healing
-                        journey.
+                    <p className="mt-4 font-avenir text-[20px] font-medium leading-9 tracking-normal text-[#1c2e22]">
+                        These gentle assessments are crafted to help you uncover meaningful insights, spot familiar patterns, and confidently take the next step in your healing
+journey.
                     </p>
                 </div>
             </Container>

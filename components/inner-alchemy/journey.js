@@ -13,16 +13,17 @@ const pillars = [
 
 function Journey() {
   return (
-    <section className="bg-[#FFF6E2] lg:py-20">
+    <section className="bg-[#FFF6E2] lg:py-20 relative isolate ">
+      <Image fill src="/images/howWork-bg.png" alt="" sizes="100vw" className="-z-10 object-cover object-right xl:object-center" />
       <Container>
         <div>
           <div className="flex w-full justify-center gap-4  lg:gap-10">
             <div className="lg:w-[50%]">
-              <p className="font-avenir text-center text-sm font-medium uppercase leading-[1.4] tracking-[2px] text-[#1C2E22] sm:text-lg sm:tracking-[3px] xl:text-[22px] xl:leading-[76.97px]">The journey</p>
-              <h2 className="mt-3 font-cormorant text-center text-[40px] font-semibold capitalize leading-[1.05] text-[#1C2E22] sm:text-[52px] xl:mt-0 xl:text-[66px] xl:leading-[84px]">
+              <p className="font-avenir text-center text-sm font-medium uppercase leading-[1.4] tracking-[2px] text-[#fff] sm:text-lg sm:tracking-[3px] xl:text-[22px] xl:leading-[76.97px]">The journey</p>
+              <h2 className="mt-3 font-cormorant text-center text-[40px] font-semibold capitalize leading-[1.05] text-[#fff] sm:text-[52px] xl:mt-0 xl:text-[66px] xl:leading-[84px]">
                 what we’ll work on
               </h2>
-                <p className="font-avenir text-base text-center font-normal leading-[130%] text-[#1C2E22] sm:text-xl xl:text-[22px] xl:leading-[120%]">
+                <p className="font-avenir text-base text-center font-normal leading-[130%] text-[#fff] sm:text-xl xl:text-[22px] xl:leading-[120%]">
                 These four pillars guide our work together, helping you move from insight to lasting change.
               </p>
             </div>
@@ -40,12 +41,12 @@ function Journey() {
                     <div className="relative flex aspect-square w-[100px] items-center justify-center rounded-full border border-[#F0B75B] bg-[#1C2E22]">
                       <Image src={p.icon} alt="" width={38} height={38} />
                     </div>
-                    <h3 className="text-center font-cormorant text-[26px] font-bold uppercase leading-[1.15] text-[#1C2E22] xl:text-[30.84px] xl:leading-[34.96px]">{p.title}</h3>
-                    <p className="text-center font-avenir text-lg font-normal leading-[1.5] xl:text-[22.62px] xl:leading-[34.96px]">{p.text}</p>
-                    <div className="h-0.5 w-[68px] bg-[#F0B75B]" />
-                    <Link href="#how-it-works" className="flex items-center gap-2 font-cormorant text-[24px] font-semibold capitalize leading-[32.9px] text-[#1C2E22] xl:text-[26.73px]">
+                    <h3 className="text-center font-cormorant text-[26px] font-bold uppercase leading-[1.15] text-[#fff] xl:text-[30.84px] xl:leading-[34.96px]">{p.title}</h3>
+                    <p className="text-center font-avenir text-lg font-normal leading-[1.5] xl:text-[22.62px] xl:leading-[34.96px] text-[#fff]">{p.text}</p>
+                    {/* <div className="h-0.5 w-[68px] bg-[#F0B75B]" /> */}
+                    {/* <Link href="#how-it-works" className="flex items-center gap-2 font-cormorant text-[24px] font-semibold capitalize leading-[32.9px] text-[#1C2E22] xl:text-[26.73px]">
                       <span className="underline">Explore</span> <ArrowRight />
-                    </Link>
+                    </Link> */}
                   </div>
                 </div>
               </div>

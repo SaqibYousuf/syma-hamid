@@ -193,7 +193,7 @@ export function EmotionalWheelSection({ wheel = null }) {
 
             <div
               ref={cardRef}
-              className="relative flex h-[640px] w-full flex-col overflow-hidden rounded-2xl border border-[#E6DCCB] bg-[#F4EFE6] text-[#2B2F2A] shadow-xl sm:h-[580px]"
+              className="relative flex w-full flex-col overflow-hidden rounded-2xl border border-[#E6DCCB] bg-[#F4EFE6] text-[#2B2F2A] shadow-xl "
             >
               {/* background art */}
               <Image

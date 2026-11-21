@@ -9,7 +9,7 @@ export default function AboutIntroSection() {
       {/* Full-section background image */}
       <div className="absolute inset-0">
         <Image
-          src="/images/about/dr_syma_portrait.png"
+          src="/images/about/dr_syma_portrait-new.png"
           alt="Dr. Syma Portrait"
           fill
           priority
@@ -22,7 +22,7 @@ export default function AboutIntroSection() {
       </div>
 
       {/* Right 50% content, vertically centered */}
-      <div className="relative z-10 mx-auto flex min-h-150 w-full max-w-8xl items-center justify-end px-5 py-12 sm:min-h-162.5 sm:px-8 lg:min-h-175 lg:px-12 xl:px-14">
+      <div className="relative z-10 mx-auto flex min-h-150 w-full max-w-8xl items-center justify-start px-5 py-12 sm:min-h-162.5 sm:px-8 lg:min-h-175 lg:px-12 xl:px-14">
         <div className="w-full px-4 text-white sm:pr-0 sm:pl-10 lg:w-1/2 ">
           <h1 className="mb-5 font-cormorant text-3xl text-[#1c2e22] font-semibold leading-[1.05] capitalize sm:mb-6 sm:text-5xl lg:text-[80px] lg:leading-21">
             About Me
@@ -41,6 +41,11 @@ export default function AboutIntroSection() {
               connection. I believe that feeling seen, heard and understood is an essential part of
               meaningful therapeutic work.
             </p>
+
+            <ol className="font-avenir text-[#1c2e22] text-[16px] font-bold">
+              <li>1. Doctor of Psychology (PsyD)</li>
+              <li>2. Licensed Neuro-Linguistic Programming (NLP) Practitioner</li>
+            </ol>
           </div>
         </div>
       </div>

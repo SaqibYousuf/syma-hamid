@@ -28,6 +28,18 @@ const therapyItems = [
       "Relationship transitions",
     ],
   },
+  {
+    num: "03",
+    title: "Counselling",
+    description:
+      "Counselling offers focused support when you are navigating a particular challenge, transition or decision, creating space to understand what is happening and determine your next step.",
+    suitedFor: [
+      "Life Transitions",
+      "Emotional Difficulties",
+      "Grief & Loss",
+      "Personal Growth",
+    ],
+  },
 ];
 
 const counsellingItems = [
@@ -72,14 +84,14 @@ export default function TherapyCounsellingSection() {
       />
 
       <div className="relative mx-auto w-full max-w-7xl px-5 py-16 sm:px-8 lg:px-16 lg:py-24">
-        <div className="grid grid-cols-1 gap-16 lg:grid-cols-2 lg:gap-0">
+        <div className="">
           {/* ---------------- Therapy ---------------- */}
           <div className="lg:border-r lg:border-[#DCD3C3] lg:pr-14">
             <SectionLabel>Therapy</SectionLabel>
 
-            <div className="divide-y divide-[#DCD3C3]">
+            <div className=" flex items-start">
               {therapyItems.map((item) => (
-                <article key={item.num} className="flex gap-4 py-8 first:pt-0 last:pb-0 sm:gap-6">
+                <article key={item.num} className="flex gap-4 py-0 first:pt-0 last:pb-0 sm:gap-6 h-[]">
                   <Num className="pt-1">{item.num}</Num>
 
                   <div className="min-w-0 border-l border-[#C9B48E]/70 pl-5 sm:pl-6">
@@ -115,7 +127,7 @@ export default function TherapyCounsellingSection() {
           </div>
 
           {/* ---------------- Counselling ---------------- */}
-          <div className="lg:pl-14">
+          {/* <div className="lg:pl-14">
             <SectionLabel>Counselling</SectionLabel>
 
             <p className="max-w-md text-[15px] leading-7 text-[#575147]">
@@ -138,7 +150,7 @@ export default function TherapyCounsellingSection() {
                 </li>
               ))}
             </ul>
-          </div>
+          </div> */}
         </div>
       </div>
     </section>

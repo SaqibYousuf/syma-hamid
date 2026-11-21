@@ -1,6 +1,7 @@
 import { connection } from "next/server";
 import { WorkshopCard } from "@/components/workshops/workshop-card";
 import { listUpcomingWorkshops } from "@/lib/workshops";
+import Image from "next/image";
 
 export const metadata = {
   title: "Workshops",
@@ -20,16 +21,27 @@ export default async function WorkshopsPage() {
   }
 
   return (
-    <main className="min-h-screen bg-[#F7F4EE] font-avenir text-[#5A5649]">
-      <section className="mx-auto max-w-7xl px-4 pb-20 pt-16 sm:px-6 lg:px-8">
+    <main className="relative min-h-screen bg-[#F7F4EE] font-avenir text-[#5A5649]">
+      <div className="absolute inset-0 z-2">
+          <Image
+            src="/images/services/celestial_bg.png"
+            alt=""
+            fill
+            priority
+            sizes="100vw"
+            className="object-cover object-right "
+          />
+        </div>
+      <section className="relative z-10 mx-auto max-w-7xl px-4 pb-20 pt-16 sm:px-6 lg:px-8">
         <header className="mx-auto max-w-2xl text-center">
-          <p className="text-xs font-medium uppercase tracking-[0.3em] text-[#223329]">Workshops</p>
-          <h1 className="mt-4 font-cormorant text-4xl font-semibold leading-tight text-[#223329] sm:text-5xl">
-            Spaces to pause, reflect and grow
-          </h1>
+          <h1 className=" font-cormorant text-3xl text-[#1c2e22] font-semibold leading-[1.05] capitalize sm:text-5xl lg:text-[80px] lg:leading-21 xl:text-[94px] xl:leading-[84px]">Innerflow workshop series</h1>
+          <p className="mt-4 font-avenir text-[20px] font-medium leading-9 tracking-normal text-[#1c2e22]">
+            Each workshop is designed as an interactive,
+deep reflective conversation with Dr. Syma Hamid
+          </p>
           <div className="mx-auto mt-5 h-px w-16 bg-[#223329]/30" />
           <p className="mt-5 text-[15px] leading-relaxed text-[#6B675C]">
-            Small, in-person conversations led by experienced practitioners. Seats are limited and must be reserved in advance.
+            Limited seat workshop gatherings
           </p>
         </header>
 

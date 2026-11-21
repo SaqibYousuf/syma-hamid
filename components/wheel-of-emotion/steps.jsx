@@ -28,11 +28,11 @@ export function StepChooseEmotion({ emotions, quote, selectedId, onSelect }) {
   return (
     <div className="relative z-10 flex min-h-0 flex-1">
       <div className="flex min-w-0 flex-1 flex-col overflow-y-auto px-6 pb-6 sm:px-10">
-        <Eyebrow>The emotional wheel</Eyebrow>
-        <Title className="mt-1.5">What are you feeling?</Title>
+        <Eyebrow>The Wheel of Emotions</Eyebrow>
+        <Title className="mt-1.5">Where are you emotionally <br/> right now?</Title>
         <p className="mt-2 max-w-75 text-[12px] leading-relaxed text-[#4A4D46]">
-          Choose the emotion that feels most familiar right now. You can always explore
-          more.
+          Select the emotion that feels most familiar right now. Take your time you can
+explore others whenever you're ready.
         </p>
         <div className="flex flex-1 items-center justify-center py-4">
           <EmotionWheel emotions={emotions} selectedId={selectedId} onSelect={onSelect} />

@@ -2,7 +2,7 @@ import Image from "next/image";
 
 export default function ServicesHero() {
   return (
-    <section className="relative flex min-h-screen w-full items-center overflow-hidden bg-[#1C2E22]">
+    <section className="relative flex min-auto w-full items-center overflow-hidden bg-[#1C2E22]">
       <div className="absolute inset-0">
         <Image
           src="/images/services/celestial_bg.png"
@@ -14,7 +14,7 @@ export default function ServicesHero() {
         />
       </div>
 
-      <div className="relative z-10 mx-auto w-full max-w-7xl px-5 py-24 sm:px-8 sm:py-28 lg:px-16">
+      <div className="relative z-10 mx-auto w-full max-w-7xl px-5 py-14 sm:px-8 sm:py-14 lg:px-16">
         <div className="max-w-2xl">
           {/* <span className="block font-avenir text-xs font-medium uppercase tracking-[0.25em] text-[#1C2E22] sm:text-sm">
             Services

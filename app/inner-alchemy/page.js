@@ -5,7 +5,7 @@ import HowWork from "@/components/inner-alchemy/how-work";
 
 export const metadata = {
   title: "Inner Alchemy Sessions",
-  description: "A guided 60-minute deep-dive to understand the patterns beneath what you're experiencing, reframe limiting narratives and move forward with clarity.",
+  description: "Each session is a 60-minute deep dive designed to help you understand the patterns beneath what you're experiencing, reframe limiting narratives, and move forward with greater clarity.",
 };
 
 export default function InnerAlchemyPage() {
@@ -14,7 +14,7 @@ export default function InnerAlchemyPage() {
       <Hero />
       <Experience />
       <Journey />
-      <HowWork />
+      {/* <HowWork /> */}
     </div>
   );
 }

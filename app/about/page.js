@@ -13,7 +13,7 @@ export default function AboutMePage() {
     <div className="w-full overflow-hidden bg-[#FAF8F5] font-sans text-[#2C2925] antialiased">
       <AboutIntroSection />
       <AboutApproachSection />
-      <CredentialsSection />
+      {/* <CredentialsSection /> */}
       <NoteFromDrSymaSection />
     </div>
   );

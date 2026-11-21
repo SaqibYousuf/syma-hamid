@@ -4,7 +4,7 @@ import Image from "next/image";
 
 export default function AboutApproachSection() {
   return (
-    <section className="relative min-h-150 w-full overflow-hidden bg-[#F3EFEA] sm:min-h-162.5 lg:min-h-175">
+    <section className="relative min-h-150 w-full overflow-hidden bg-[#F3EFEA] sm:min-h-162.5 lg:min-h-[500px]">
       {/* Full-section background image */}
       <div className="absolute inset-0">
         <Image
@@ -20,7 +20,7 @@ export default function AboutApproachSection() {
       </div>
 
       {/* Left-aligned text */}
-      <div className="relative z-10 mx-auto flex min-h-150 w-full max-w-7xl items-center px-5 py-12 sm:min-h-162.5 sm:px-8 lg:min-h-175 lg:px-16 xl:px-20">
+      <div className="relative z-10 mx-auto flex min-h-150 w-full max-w-7xl items-center px-5 sm:min-h-162.5 sm:px-8 lg:min-h-[500px] lg:px-16 xl:px-20">
         <div className="w-full max-w-xl lg:w-1/2 pl-2 pr-2">
           <h2 className="mb-5 font-cormorant text-3xl text-[#1c2e22] font-semibold leading-[1.05] capitalize sm:mb-6 sm:text-5xl lg:text-[80px] lg:leading-21">
             My Approach

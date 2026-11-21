@@ -40,10 +40,10 @@ function Navbar() {
       <div className="px-4 md:px-6">
         <div className="mx-auto flex max-w-[1720px] items-center justify-between gap-4 py-3 lg:py-4">
           <Link href="/" aria-label="Dr. Syma Hamid — Home" className="shrink-0">
-            <Image src="/images/logo.png" alt="Dr. Syma Hamid" width={275} height={53} priority className="h-9 w-auto sm:h-[42px] 2xl:h-[45px]" />
+            <Image src="/images/logo.png" alt="Dr. Syma Hamid" width={275} height={53} priority className="h-9 w-auto sm:h-[42px] 2xl:h-[50px]" />
           </Link>
 
-          <nav aria-label="Main" className="hidden items-center justify-center gap-4 xl:flex 2xl:gap-6">
+          <nav aria-label="Main" className="hidden items-center justify-center gap-4 xl:flex">
             {NAV_LINKS.map((link) => {
               const active = isActive(pathname, link.href);
               return (
@@ -51,7 +51,7 @@ function Navbar() {
                   key={link.href}
                   href={link.href}
                   aria-current={active ? "page" : undefined}
-                  className={`relative whitespace-nowrap font-urbanist text-base font-medium leading-[19.5px] tracking-[0.32px] text-[#A67539] transition-colors hover:text-[#1C2E22] 2xl:text-lg ${
+                  className={`relative whitespace-nowrap font-urbanist text-sm font-medium leading-[19.5px] tracking-[0.32px] text-[#A67539] transition-colors hover:text-[#1C2E22] 2xl:text-base ${
                     active ? "text-[#1C2E22] after:absolute after:-bottom-1.5 after:left-0 after:h-px after:w-full after:bg-[#A67539]" : ""
                   }`}
                 >

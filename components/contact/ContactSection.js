@@ -9,26 +9,31 @@ import {
     ArrowRight,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import Link from "next/link";
 const contactDetails = [
     {
         icon: MapPin,
         title: "Location",
-        lines: ["Islamabad, Pakistan", "(Exact address will be shared", "upon booking)"],
+        lines: ["Sector F-11,", "Islamabad, Pakistan"],
+        href:""
     },
     {
         icon: Monitor,
-        title: "Consultations",
-        lines: ["Available in person and online,", "wherever most beneficial for you."],
+        title: "Consultations Formats",
+        lines: ["Flexible in-person", "and virtual options tailored to your needs."],
+        href:''
     },
     {
         icon: Mail,
         title: "Email",
-        lines: ["drysyma@gmail.com"],
+        lines: ["syma@symahamid.com"],
+        href: "mailto:syma@symahamid.com",
     },
     {
         icon: Phone,
         title: "Phone / WhatsApp",
-        lines: ["+92 300 1234567", "(For appointment inquiries only)"],
+        lines: ["+92 339 5166216", "(Dedicated to appointment inquiries and scheduling)"],
+        href: "tel:+923395166216",
     },
 ];
 
@@ -65,27 +70,20 @@ export default function ContactSection() {
 
                     <div className="relative mx-auto max-w-5xl">
                         {/* Contact label */}
-                        <p className="font-avenir text-sm font-medium uppercase leading-[120%] tracking-[2px] text-[#1C2E22] sm:text-lg sm:tracking-[3px] xl:text-[22px]">
-                            Contact
-                            <span className="ml-3 inline-block h-px w-12 bg-[#C9B48E] align-middle" />
-                        </p>
+               
 
                         {/* Main heading */}
-                        <h2 className="mt-2 font-cormorant text-[40px] font-semibold capitalize leading-[100%] text-[#1C2E22] sm:text-[52px] xl:text-[66px]">
-                            Get in touch.
+                        <h2 className="mt-2  font-cormorant text-3xl text-[#1c2e22] font-semibold leading-[1.05] capitalize sm:text-5xl lg:text-[80px] lg:leading-21">
+                            Begin the <br/> conversation
                         </h2>
 
                         {/* Description */}
-                        <p className="mt-3 max-w-md font-avenir text-base font-normal leading-[1.45] text-[#1C2E22] sm:text-xl xl:text-[25px] xl:leading-[120%]">
-                            If you would like to book an appointment, have a question,
-                            or simply want to know more, I would be glad to hear from you.
+                        <p className="mt-3 max-w-md font-avenir text-[20px] font-medium leading-9 tracking-normal text-[#1c2e22]">
+                            Taking the first step is often the most important. If you have questions, need more
+information, or wish to reserve a session, please feel free to reach out.
                         </p>
 
-                        <p className="mt-5 max-w-sm border-t border-[#C9B48E]/60 pt-4 font-cormorant text-base italic leading-snug text-[#92754F] sm:text-lg">
-                            The first step towards change often begins
-                            <br />
-                            with a conversation.
-                        </p>
+                      
 
 
                         {/* Contact details and form */}
@@ -96,7 +94,7 @@ export default function ContactSection() {
                                     const Icon = item.icon;
 
                                     return (
-                                        <div key={item.title} className="flex items-start gap-3">
+                                        <Link href={item?.href} key={item.title} className="flex items-start gap-3">
                                             <div className="flex size-10 shrink-0 items-center justify-center rounded-full bg-[#EAE0CF]">
                                                 <Icon
                                                     size={17}
@@ -118,7 +116,7 @@ export default function ContactSection() {
                                                     ))}
                                                 </p>
                                             </div>
-                                        </div>
+                                        </Link>
                                     );
                                 })}
 
@@ -189,8 +187,7 @@ export default function ContactSection() {
             </div>
 
             {/* Appointment banner */}
-            <section className="relative overflow-hidden bg-[#0B241D] text-[#F4F1EA]">
-                {/* Decorative background texture */}
+            {/* <section className="relative overflow-hidden bg-[#0B241D] text-[#F4F1EA]">
                 <div
                     aria-hidden="true"
                     className="pointer-events-none absolute inset-0"
@@ -202,7 +199,7 @@ export default function ContactSection() {
                 />
 
                 <div className="relative mx-auto grid max-w-300 grid-cols-1 items-center gap-8 px-6 py-8 sm:px-10 lg:grid-cols-[minmax(0,1fr)_1px_auto] lg:gap-11 lg:px-12 lg:py-10">
-                    {/* Heading */}
+ 
                     <div>
                         <p className="flex items-center gap-3 font-avenir text-[9px] font-medium uppercase tracking-[2.5px] text-white">
                             Appointments
@@ -220,7 +217,6 @@ export default function ContactSection() {
                         </p>
                     </div>
 
-                    {/* Center divider and star */}
                     <div className="relative hidden h-26 items-center justify-center lg:flex">
                         <span className="absolute inset-y-0 left-1/2 w-px -translate-x-1/2 bg-[#A8875A]/60" />
                         <span className="relative z-10 bg-transparent px-1 font-cormorant text-[29px] leading-none text-[#B89A65]">
@@ -228,7 +224,6 @@ export default function ContactSection() {
                         </span>
                     </div>
 
-                    {/* Appointment button */}
                     <div>
                         <a
                             href="/appointment"
@@ -241,7 +236,7 @@ export default function ContactSection() {
                         </a>
                     </div>
                 </div>
-            </section>
+            </section> */}
         </section>
     );
 }

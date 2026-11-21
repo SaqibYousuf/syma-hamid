@@ -27,15 +27,16 @@ export default function FaqSection() {
         <div className="relative z-10 bg-[#F4F1EA]/90 px-5 py-14 sm:px-8 lg:px-14 lg:py-20 xl:px-20">
           <header className="flex flex-col gap-8 xl:flex-row xl:items-start xl:justify-between">
             <div className="max-w-xl">
-              <p className="text-[11px] font-medium uppercase tracking-[0.25em] text-[#223329]/80">
+              <h1 className=" font-cormorant text-3xl text-[#1c2e22] font-semibold leading-[1.05] capitalize sm:text-5xl lg:text-[80px] lg:leading-21 xl:text-[94px] xl:leading-[84px]">
                 Frequently asked questions
+              </h1>
+
+              <p className="mt-4 font-avenir text-[20px] font-medium leading-9 tracking-normal text-[#1c2e22]">
+                Questions are always welcome. Taking the first
+step toward change starts with a conversation.
               </p>
 
-              <h2 className="mt-4 font-cormorant text-4xl font-medium leading-[1.05] text-[#223329] sm:text-5xl xl:text-[56px]">
-                A few things you may want to know.
-              </h2>
-
-              <p className="mt-5 max-w-md text-[15px] leading-7 text-[#575147]">
+              <p className="mt-5 max-w-md font-avenir text-[#1c2e22] text-[16px] font-normal">
                 Starting something new often comes with questions. Here are some of the most
                 common ones.
               </p>

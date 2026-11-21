@@ -10,21 +10,22 @@ const goldLine =
 
 function Hero() {
   return (
-    <section className="relative flex min-h-[640px] w-full flex-col items-center justify-center px-4 py-14 md:px-6 lg:min-h-[600px] xl:min-h-[40vw] xl:py-10">
+    <section className="relative flex min-h-[640px] w-full flex-col justify-center px-4 py-14 md:px-6 lg:min-h-[600px] xl:min-h-[40vw] xl:py-10">
       <Image fill priority src="/images/alchemy-bg.png" alt="" sizes="100vw" className="object-cover object-[30%_center] xl:object-center" />
+      <div className="bg-gradient-to-r from-white/50 to-transparent absolute w-full h-full left-0"/>
       <div className="absolute inset-0 bg-[#FBF8F3]/55 lg:hidden" />
       <div className="relative flex w-full max-w-[752px] flex-col items-start gap-4 py-6 sm:gap-[22px] lg:mr-[22%] lg:max-w-[600px] xl:mr-0 xl:max-w-[752px]">
-        <p className="font-avenir text-sm font-medium uppercase leading-[100%] tracking-[2px] text-[#1C2E22] sm:text-lg sm:tracking-[3px] xl:text-[22px]">the signature experience</p>
-        <h1 className="font-cormorant text-[48px] font-semibold uppercase leading-[0.95] text-[#1C2E22] sm:text-[64px] lg:text-[76px] xl:text-[94px] xl:leading-[84px]">
+        {/* <p className="font-avenir text-sm font-medium uppercase leading-[100%] tracking-[2px] text-[#1C2E22] sm:text-lg sm:tracking-[3px] xl:text-[22px]">the signature experience</p> */}
+        <h1 className=" font-cormorant text-3xl text-[#1c2e22] font-semibold leading-[1.05] capitalize sm:text-5xl lg:text-[80px] lg:leading-21 xl:text-[94px] xl:leading-[84px]">
           inner alchemy sessions
         </h1>
-        <p className="font-cormorant text-[32px] font-medium italic leading-[1.15] text-[#1C2E22] sm:text-[40px] xl:text-[48px] xl:leading-[55px]">Real change begins within</p>
+        <p className="font-avenir text-[20px] font-medium leading-9 tracking-normal text-[#1c2e22]">Real change begins within</p>
         <div className="flex items-center gap-4 sm:gap-5">
           <div className={goldLine} />
           <StarIcon />
           <div className={goldLine} />
         </div>
-        <p className="font-avenir text-base font-normal leading-[1.55] text-[#1C2E22] sm:text-xl xl:text-[25px] xl:leading-[36px]">
+        <p className="font-avenir text-[#1c2e22] text-[16px] font-normal">
           A guided 60-minute deep-dive designed to help you understand the patterns beneath what you're experiencing, reframe limiting narratives, and move forward with greater clarity.
           </p>
         <Link

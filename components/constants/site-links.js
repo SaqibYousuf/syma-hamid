@@ -16,8 +16,14 @@ export const BOOKING_HREF = "/contact";
 
 // Replace "#" with real profile URLs when available
 export const SOCIAL_LINKS = {
-  facebook: "#",
-  instagram: "#",
-  linkedin: "#",
-  x: "#",
+  facebook: "https://www.facebook.com/Symapsychologist/",
+  instagram: "https://www.instagram.com/dr.symahamid/",
+  linkedin: "https://www.linkedin.com/in/dr-syma-hamid-3b2b69303/",
+  youtube: "https://www.youtube.com/@drsymahamid",
 };
+
+
+
+
+
+
