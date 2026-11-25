@@ -11,14 +11,14 @@ function Experience() {
         <Container className="py-14 md:py-16 lg:py-20">
           <div className="flex flex-col gap-10 lg:flex-row lg:items-center lg:justify-between lg:gap-6">
             <div className="lg:w-[56%]">
-              <p className="font-avenir text-sm font-medium uppercase leading-[1.4] tracking-[2px] text-[#FAF6EF] sm:text-lg sm:tracking-[3px] xl:text-[22px] xl:leading-[76.97px]">
+              <p className="font-urbanist text-sm font-medium uppercase leading-[1.4] tracking-[2px] text-[#FAF6EF] sm:text-lg sm:tracking-[3px] xl:text-[22px] xl:leading-[76.97px]">
                 the signature experience
               </p>
               <h2 className="mt-3 font-cormorant text-[40px] font-semibold capitalize leading-[1.05] text-[#FAF6EF] sm:text-[52px] xl:mt-0 xl:text-[66px] xl:leading-[84px]">
                 inner alchemy sessions <br />
                 <span className="font-cormorant text-[32px] font-medium italic text-[#A67539] sm:text-[44px] xl:text-[55px]">Real change begins within</span>
               </h2>
-              <p className="mt-4 font-avenir text-base font-normal leading-[1.55] text-white sm:text-xl xl:text-[25px] xl:leading-[36px]">
+              <p className="mt-4 font-urbanist text-base font-normal leading-[1.55] text-white sm:text-xl xl:text-[25px] xl:leading-[36px]">
                 A guided 60-minute deep-dive designed to help you understand the patterns beneath what you&apos;re experiencing, reframe limiting narratives, and move forward with greater clarity.
               </p>
               <Link href="/inner-alchemy" className="mt-6 inline-flex items-center gap-2 font-cormorant text-xl font-semibold text-[#F0B75B] underline underline-offset-4 hover:text-white">

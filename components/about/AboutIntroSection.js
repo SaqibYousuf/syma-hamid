@@ -9,7 +9,7 @@ export default function AboutIntroSection() {
       {/* Full-section background image */}
       <div className="absolute inset-0">
         <Image
-          src="/images/about/dr_syma_portrait-new.png"
+          src="/images/about/dr_syma_portrait-new.jpeg"
           alt="Dr. Syma Portrait"
           fill
           priority

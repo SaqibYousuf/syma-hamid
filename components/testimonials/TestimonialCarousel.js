@@ -20,6 +20,22 @@ import {
 // Use a blank line ("\n\n") inside `text` to start a new paragraph.
 export const testimonials = [
   {
+    id: "Marie Therese Jabra",
+    name: "Marie Therese Jabra",
+    age: 38,
+    country: "Lebanon",
+    type: "",
+    text: "Syma supported me through some very difficult times in my life. I assure you that her commitment to her professional career is without any question. I have no doubt that she will make a positive change for the life of people around her and her patients",
+  },
+  {
+    id: "Mukhtar Ahmed",
+    name: "Mukhtar Ahmed",
+    age: 56,
+    country: "UK",
+    type: "",
+    text: "5 stars is an understatement as a professional she is way beyond that, book asession with her and experience it for yourself and see how she can turn your life around. An extraordinary, gifted and talented psychologist most definitely the best in Pakistan",
+  },
+  {
     id: "haseeb",
     name: "Haseeb Ali",
     age: 35,

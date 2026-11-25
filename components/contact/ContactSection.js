@@ -78,7 +78,7 @@ export default function ContactSection() {
                         </h2>
 
                         {/* Description */}
-                        <p className="mt-3 max-w-md font-avenir text-[20px] font-medium leading-9 tracking-normal text-[#1c2e22]">
+                        <p className="mt-3 max-w-md font-urbanist text-[20px] font-medium leading-9 tracking-normal text-[#1c2e22]">
                             Taking the first step is often the most important. If you have questions, need more
 information, or wish to reserve a session, please feel free to reach out.
                         </p>
@@ -104,11 +104,11 @@ information, or wish to reserve a session, please feel free to reach out.
                                             </div>
 
                                             <div className="pt-0.5">
-                                                <h3 className="font-avenir text-sm font-medium leading-[120%] text-[#1C2E22] sm:text-base">
+                                                <h3 className="font-urbanist text-sm font-medium leading-[120%] text-[#1C2E22] sm:text-base">
                                                     {item.title}
                                                 </h3>
 
-                                                <p className="mt-1 font-avenir text-xs font-normal leading-[1.45] text-[#575147] sm:text-sm">
+                                                <p className="mt-1 font-urbanist text-xs font-normal leading-[1.45] text-[#575147] sm:text-sm">
                                                     {item.lines.map((line, index) => (
                                                         <span key={index} className="block">
                                                             {line}
@@ -201,7 +201,7 @@ information, or wish to reserve a session, please feel free to reach out.
                 <div className="relative mx-auto grid max-w-300 grid-cols-1 items-center gap-8 px-6 py-8 sm:px-10 lg:grid-cols-[minmax(0,1fr)_1px_auto] lg:gap-11 lg:px-12 lg:py-10">
  
                     <div>
-                        <p className="flex items-center gap-3 font-avenir text-[9px] font-medium uppercase tracking-[2.5px] text-white">
+                        <p className="flex items-center gap-3 font-urbanist text-[9px] font-medium uppercase tracking-[2.5px] text-white">
                             Appointments
                             <span className="h-px w-14 bg-[#A8875A]/70" />
                         </p>

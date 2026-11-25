@@ -22,9 +22,9 @@ function Hero() {
       <div className="relative w-full">
         <Container className="py-12 lg:py-16 xl:py-20">
           <div className="flex w-full max-w-[752px] flex-col items-start gap-4 py-2 sm:gap-[22px] lg:max-w-[600px] xl:max-w-[752px]">
-            <p className=" font-cormorant text-3xl text-[#1c2e22] font-semibold leading-[1.05] capitalize sm:text-5xl lg:text-[80px] lg:leading-21">
+            <h1 className=" font-cormorant text-3xl text-[#1c2e22] font-semibold leading-[1.05] capitalize sm:text-5xl lg:text-[80px] lg:leading-21">
               Deeper insight.<br/> Lasting change
-            </p>
+            </h1>
             <h1 className="font-avenir text-[20px] font-medium leading-9 tracking-normal text-[#1c2e22]">
               Real change begins within
             </h1>
