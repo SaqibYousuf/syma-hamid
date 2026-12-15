@@ -1,4 +1,4 @@
-import { Cormorant_Garamond, Urbanist } from "next/font/google";
+import { Cormorant_Garamond, Urbanist, Montserrat } from "next/font/google";
 import localFont from "next/font/local";
 import "./globals.css";
 import Navbar from "../components/constants/navbar";
@@ -16,6 +16,13 @@ const urbanist = Urbanist({
   variable: "--font-urbanist",
   subsets: ["latin"],
   weight: ["100", "200", "300", "400", "500", "600", "700", "800", "900"],
+});
+
+
+export const montserrat = Montserrat({
+  subsets: ["latin"],
+  weight: ["400", "500", "600"],
+  variable: "--font-montserrat",
 });
 
 const avenirNextW1G = localFont({

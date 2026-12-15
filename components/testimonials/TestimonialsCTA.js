@@ -9,13 +9,13 @@ export default function TestimonialsCTA() {
         If you are considering change work, know that you are not alone.
       </p>
 
-      <p className="mb-6 font-avenir text-xs font-light text-[#1C2E22]/85 sm:text-sm">
+      <p className="mb-6 font-avenir text-base font-light text-[#1C2E22]/85 sm:text-sm">
         Change is possible - and it often begins with a conversation.
       </p>
 
       <button
         type="button"
-        className="group inline-flex items-center gap-2.5 rounded-xl bg-[#223329] px-7 py-3.5 font-avenir text-xs font-medium text-[#F2EFE9] shadow-md transition-colors hover:bg-[#1C2E22] sm:text-sm"
+        className="group inline-flex items-center gap-2.5 rounded-xl bg-[#223329] px-7 py-3.5 font-avenir text-sm font-medium text-[#F2EFE9] shadow-md transition-colors hover:bg-[#1C2E22] sm:text-sm"
       >
         <span>Work with Dr Syma</span>
 

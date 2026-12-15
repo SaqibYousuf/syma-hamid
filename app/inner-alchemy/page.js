@@ -2,6 +2,7 @@ import Hero from "@/components/inner-alchemy/hero";
 import Experience from "@/components/inner-alchemy/experience";
 import Journey from "@/components/inner-alchemy/journey";
 import HowWork from "@/components/inner-alchemy/how-work";
+import InnerAlchemySection from "@/components/inner-alchemy/InnerAlchemySection";
 
 export const metadata = {
   title: "Inner Alchemy Sessions",
@@ -11,9 +12,10 @@ export const metadata = {
 export default function InnerAlchemyPage() {
   return (
     <div>
-      <Hero />
-      <Experience />
-      <Journey />
+      <InnerAlchemySection />
+      {/* <Hero /> */}
+      {/* <Experience />
+      <Journey /> */}
       {/* <HowWork /> */}
     </div>
   );

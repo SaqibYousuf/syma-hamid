@@ -48,7 +48,7 @@ export default function AssessmentIntro({ assessment, onBegin, onBack }) {
 
                 {/* Title and description */}
                 <div className="mx-auto mb-7 w-full max-w-145 text-center sm:mb-10">
-                    <span className="block font-avenir text-xs font-medium uppercase leading-relaxed tracking-[1.5px] text-[#FAF6EF] sm:text-sm sm:tracking-[2px] md:text-[16.99px] md:tracking-[2.32px]">
+                    <span className="block font-avenir text-sm font-medium uppercase leading-relaxed tracking-[1.5px] text-[#FAF6EF] sm:text-sm sm:tracking-[2px] md:text-[16.99px] md:tracking-[2.32px]">
                         Assessment
                     </span>
 

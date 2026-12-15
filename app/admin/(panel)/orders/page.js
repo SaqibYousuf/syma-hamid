@@ -62,15 +62,15 @@ export default async function OrdersPage({ searchParams }) {
 
       <div className="mb-4 grid grid-cols-3 gap-3">
         <Card className="p-4">
-          <p className="text-xs font-semibold uppercase tracking-wider text-[#8A8478]">Awaiting payment</p>
+          <p className="text-sm font-semibold uppercase tracking-wider text-[#8A8478]">Awaiting payment</p>
           <p className="mt-1 font-cormorant text-3xl font-bold text-amber-700">{stats.pending}</p>
         </Card>
         <Card className="p-4">
-          <p className="text-xs font-semibold uppercase tracking-wider text-[#8A8478]">Confirmed</p>
+          <p className="text-sm font-semibold uppercase tracking-wider text-[#8A8478]">Confirmed</p>
           <p className="mt-1 font-cormorant text-3xl font-bold text-emerald-700">{stats.confirmed}</p>
         </Card>
         <Card className="p-4">
-          <p className="text-xs font-semibold uppercase tracking-wider text-[#8A8478]">Received</p>
+          <p className="text-sm font-semibold uppercase tracking-wider text-[#8A8478]">Received</p>
           <p className="mt-1 font-cormorant text-2xl font-bold sm:text-3xl">{formatPrice(stats.revenue)}</p>
         </Card>
       </div>
@@ -117,7 +117,7 @@ export default async function OrdersPage({ searchParams }) {
           <>
             <div className="hidden overflow-x-auto md:block">
               <table className="w-full text-left text-sm">
-                <thead className="bg-[#FBF8F3] text-xs uppercase tracking-wider text-[#8A8478]">
+                <thead className="bg-[#FBF8F3] text-sm uppercase tracking-wider text-[#8A8478]">
                   <tr>
                     <th className="px-5 py-3 font-semibold">Reference</th>
                     <th className="px-5 py-3 font-semibold">Customer</th>
@@ -138,11 +138,11 @@ export default async function OrdersPage({ searchParams }) {
                       </td>
                       <td className="px-5 py-3">
                         <p className="font-semibold">{o.full_name}</p>
-                        <p className="text-xs text-[#8A8478]">{o.phone}</p>
+                        <p className="text-sm text-[#8A8478]">{o.phone}</p>
                       </td>
                       <td className="max-w-[240px] px-5 py-3 text-[#5C574F]">
                         <span className="line-clamp-1">{o.workshop_title}</span>
-                        <span className="text-xs text-[#8A8478]">{formatWorkshopDate(o.workshop_date_str)}</span>
+                        <span className="text-sm text-[#8A8478]">{formatWorkshopDate(o.workshop_date_str)}</span>
                       </td>
                       <td className="px-5 py-3">{o.seats}</td>
                       <td className="whitespace-nowrap px-5 py-3 font-medium">{formatPrice(o.total_amount)}</td>
@@ -162,12 +162,12 @@ export default async function OrdersPage({ searchParams }) {
                     <div className="flex items-start justify-between gap-3">
                       <div className="min-w-0">
                         <p className="truncate font-semibold">{o.full_name}</p>
-                        <p className="font-mono text-xs text-[#A67539]">{o.reference}</p>
+                        <p className="font-mono text-sm text-[#A67539]">{o.reference}</p>
                       </div>
                       <Badge tone={TONES[o.status]}>{STATUS_LABELS[o.status] || o.status}</Badge>
                     </div>
-                    <p className="mt-1 truncate text-xs text-[#5C574F]">{o.workshop_title}</p>
-                    <p className="text-xs text-[#8A8478]">
+                    <p className="mt-1 truncate text-sm text-[#5C574F]">{o.workshop_title}</p>
+                    <p className="text-sm text-[#8A8478]">
                       {o.seats} seat{o.seats > 1 ? "s" : ""} · {formatPrice(o.total_amount)} · {formatDate(o.created_at)}
                     </p>
                   </Link>

@@ -36,7 +36,7 @@ export default async function ResultDetailPage({ params }) {
       <div className="grid gap-6 lg:grid-cols-3">
         <div className="space-y-6 lg:col-span-1">
           <Card className="p-5">
-            <p className="text-xs font-semibold uppercase tracking-wider text-[#8A8478]">Assessment</p>
+            <p className="text-sm font-semibold uppercase tracking-wider text-[#8A8478]">Assessment</p>
             <p className="mt-1 font-semibold">
               {s.assessment_id ? (
                 <Link href={`/admin/assessments/${s.assessment_id}`} className="hover:text-[#A67539]">
@@ -46,15 +46,15 @@ export default async function ResultDetailPage({ params }) {
                 s.assessment_title
               )}
             </p>
-            <p className="mt-4 text-xs font-semibold uppercase tracking-wider text-[#8A8478]">Result</p>
+            <p className="mt-4 text-sm font-semibold uppercase tracking-wider text-[#8A8478]">Result</p>
             <p className="mt-1 font-cormorant text-2xl font-bold text-[#A67539]">{s.result_profile_title || "—"}</p>
-            <p className="mt-4 text-xs font-semibold uppercase tracking-wider text-[#8A8478]">Completed</p>
+            <p className="mt-4 text-sm font-semibold uppercase tracking-wider text-[#8A8478]">Completed</p>
             <p className="mt-1 text-sm">{formatDate(s.created_at)}</p>
           </Card>
 
           {s.scores.length > 0 && (
             <Card className="p-5">
-              <p className="mb-3 text-xs font-semibold uppercase tracking-wider text-[#8A8478]">Score breakdown</p>
+              <p className="mb-3 text-sm font-semibold uppercase tracking-wider text-[#8A8478]">Score breakdown</p>
               <ul className="space-y-3">
                 {s.scores.map((sc) => (
                   <li key={sc.profile_id ?? sc.title}>

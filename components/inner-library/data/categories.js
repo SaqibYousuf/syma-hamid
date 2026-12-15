@@ -23,8 +23,8 @@ export const BOOK = {
   tagline: "A journey inward.",
   description:
     "A deeper exploration of the patterns that shape us, the beliefs that bind us and the awareness that makes transformation possible.",
-  publication: "November 2026",
-  cover: "/images/inner-library/book-cover.jpg",
+  publication: "January 2027",
+  cover: "/images/inner-library/book-cover-new.jpg",
   // Change this when a dedicated book page exists
   href: `${LIBRARY_PATH}#subscribe`,
 };

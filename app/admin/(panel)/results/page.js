@@ -101,7 +101,7 @@ export default async function ResultsPage({ searchParams }) {
             {/* Desktop table */}
             <div className="hidden overflow-x-auto md:block">
               <table className="w-full text-left text-sm">
-                <thead className="bg-[#FBF8F3] text-xs uppercase tracking-wider text-[#8A8478]">
+                <thead className="bg-[#FBF8F3] text-sm uppercase tracking-wider text-[#8A8478]">
                   <tr>
                     <th className="px-5 py-3 font-semibold">Name</th>
                     <th className="px-5 py-3 font-semibold">Assessment</th>
@@ -115,7 +115,7 @@ export default async function ResultsPage({ searchParams }) {
                     <tr key={r.id} className="hover:bg-[#FBF8F3]">
                       <td className="px-5 py-3">
                         <p className="font-semibold">{r.name}</p>
-                        <p className="text-xs text-[#8A8478]">{r.email}</p>
+                        <p className="text-sm text-[#8A8478]">{r.email}</p>
                       </td>
                       <td className="max-w-[260px] px-5 py-3 text-[#5C574F]">
                         <span className="line-clamp-2">{r.assessment_title}</span>
@@ -140,12 +140,12 @@ export default async function ResultsPage({ searchParams }) {
                     <div className="flex items-start justify-between gap-3">
                       <div className="min-w-0">
                         <p className="truncate font-semibold">{r.name}</p>
-                        <p className="truncate text-xs text-[#8A8478]">{r.email}</p>
+                        <p className="truncate text-sm text-[#8A8478]">{r.email}</p>
                       </div>
                       {r.result_profile_title && <Badge tone="gold">{r.result_profile_title}</Badge>}
                     </div>
-                    <p className="mt-1 truncate text-xs text-[#5C574F]">{r.assessment_title}</p>
-                    <p className="text-xs text-[#8A8478]">{formatDate(r.created_at)}</p>
+                    <p className="mt-1 truncate text-sm text-[#5C574F]">{r.assessment_title}</p>
+                    <p className="text-sm text-[#8A8478]">{formatDate(r.created_at)}</p>
                   </Link>
                 </li>
               ))}

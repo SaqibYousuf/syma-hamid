@@ -34,23 +34,23 @@ export default async function WorkshopsPage() {
         </div>
       <section className="relative z-10 mx-auto max-w-7xl px-4 pb-20 pt-16 sm:px-6 lg:px-8">
         <header className="mx-auto max-w-2xl text-center">
-          <h1 className=" font-cormorant text-3xl text-[#1c2e22] font-semibold leading-[1.05] capitalize sm:text-5xl lg:text-[80px] lg:leading-21 xl:text-[94px] xl:leading-[84px]">Innerflow workshop series</h1>
-          <p className="mt-4 font-avenir text-[20px] font-medium leading-9 tracking-normal text-[#1c2e22]">
+          <h1 className="font-cormorant [text-shadow:1px_1px_white] text-3xl text-[#1c2e22] font-semibold leading-[1.05] capitalize sm:text-5xl lg:text-[80px] lg:leading-21">Innerflow workshop series</h1>
+          <p className="mt-4 font-avenir [text-shadow:1px_1px_white] text-[20px] font-medium leading-9 tracking-normal text-[#1c2e22]">
             Each workshop is designed as an interactive,
 deep reflective conversation with Dr. Syma Hamid
           </p>
           <div className="mx-auto mt-5 h-px w-16 bg-[#223329]/30" />
-          <p className="mt-5 text-[15px] leading-relaxed text-[#6B675C]">
+          <p className="mt-5 text-base leading-relaxed font-bold text-[#6B675C]">
             Limited seat workshop gatherings
           </p>
         </header>
 
         {loadError ? (
-          <p className="mx-auto mt-14 max-w-md text-center text-[15px]">
+          <p className="mx-auto mt-14 max-w-md text-center text-base">
             Workshops could not be loaded right now. Please refresh the page or try again in a few minutes.
           </p>
         ) : workshops.length === 0 ? (
-          <p className="mx-auto mt-14 max-w-md text-center text-[15px]">
+          <p className="mx-auto mt-14 max-w-md text-center text-base">
             New workshops will be announced soon. Please check back later.
           </p>
         ) : (

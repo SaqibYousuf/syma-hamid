@@ -12,7 +12,7 @@ export default function LibrarySidebar({ activeCategory }) {
   return (
     <div className="flex flex-col gap-10">
       <nav aria-label="Categories">
-        <p className="px-5 font-avenir text-xs font-semibold uppercase tracking-[3px] text-[#2B2118]">Categories</p>
+        <p className="px-5 font-avenir text-sm font-semibold uppercase tracking-[3px] text-[#2B2118]">Categories</p>
         <DiamondDivider className="mb-2 ml-5 mt-3 w-36" />
         <ul>
           {links.map((c) => {
@@ -54,7 +54,7 @@ export default function LibrarySidebar({ activeCategory }) {
         <p className="mt-6 font-avenir text-sm leading-[1.65] text-[#5A4A3B]">{BOOK.description}</p>
         <DiamondDivider className="my-4" />
         <Eyebrow>Publication anticipated</Eyebrow>
-        <p className="mt-1 font-avenir text-xs font-semibold uppercase tracking-[2.5px] text-[#2B2118]">{BOOK.publication}</p>
+        <p className="mt-1 font-avenir text-sm font-semibold uppercase tracking-[2.5px] text-[#2B2118]">{BOOK.publication}</p>
         <Link href={BOOK.href} className={`${goldButton} mt-5`}>
           Learn more <ArrowRight className="h-4 w-4" />
         </Link>

@@ -23,7 +23,7 @@ function whatsappNumber(phone) {
 function Row({ label, children }) {
   return (
     <div className="flex flex-col gap-0.5 py-2.5 sm:flex-row sm:gap-4">
-      <dt className="w-40 shrink-0 text-xs font-semibold uppercase tracking-wider text-[#8A8478] sm:pt-0.5">{label}</dt>
+      <dt className="w-40 shrink-0 text-sm font-semibold uppercase tracking-wider text-[#8A8478] sm:pt-0.5">{label}</dt>
       <dd className="min-w-0 text-sm">{children}</dd>
     </div>
   );
@@ -89,7 +89,7 @@ export default async function OrderDetailPage({ params }) {
                   </Link>
                 ) : (
                   <span>
-                    {o.workshop_title} <span className="text-xs text-[#8A8478]">(deleted)</span>
+                    {o.workshop_title} <span className="text-sm text-[#8A8478]">(deleted)</span>
                   </span>
                 )}
               </Row>

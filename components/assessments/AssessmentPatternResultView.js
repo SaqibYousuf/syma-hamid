@@ -54,7 +54,7 @@ export default function PatternResultView({ profile, isOwn = false, onBack, onNe
           </div>
 
           <div className="mb-6">
-            <span className="mb-1 block font-cormorant text-xs font-medium uppercase tracking-[0.2em] text-[#6B655B]">
+            <span className="mb-1 block font-cormorant text-sm font-medium uppercase tracking-[0.2em] text-[#6B655B]">
               {isOwn ? "Your Pattern" : "Pattern profile"}
             </span>
             <h1 className="font-cormorant text-3xl font-bold uppercase tracking-wide text-[#181D17] sm:text-4xl">{profile.title}</h1>

@@ -22,7 +22,7 @@ export default function InnerAlchemyBanner() {
 
         {/* Content */}
         <div className="relative z-10 mx-auto max-w-3xl">
-          <span className="block font-avenir text-xs font-medium uppercase tracking-[0.2em] text-[#D6CEBF]">
+          <span className="block font-avenir text-sm font-medium uppercase tracking-[0.2em] text-[#D6CEBF]">
              Now Introducing
           </span>
 

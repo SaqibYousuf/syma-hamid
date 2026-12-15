@@ -72,7 +72,7 @@ function ImageField({ label, value, onChange, hint }) {
 
   return (
     <div>
-      <span className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-[#5C574F]">{label}</span>
+      <span className="mb-1.5 block text-sm font-semibold uppercase tracking-wider text-[#5C574F]">{label}</span>
       <div className="flex items-start gap-3">
         <div className="relative flex h-20 w-28 shrink-0 items-center justify-center overflow-hidden rounded-xl border border-dashed border-[#D9CFBD] bg-[#FBF8F3]">
           {value ? (
@@ -93,9 +93,9 @@ function ImageField({ label, value, onChange, hint }) {
               </Button>
             )}
           </div>
-          <Input value={value || ""} onChange={(e) => onChange(e.target.value)} placeholder="/images/... or https://..." className="h-8 text-xs" />
-          {hint && <p className="text-xs text-[#8A8478]">{hint}</p>}
-          {error && <p className="text-xs text-red-700">{error}</p>}
+          <Input value={value || ""} onChange={(e) => onChange(e.target.value)} placeholder="/images/... or https://..." className="h-8 text-sm" />
+          {hint && <p className="text-sm text-[#8A8478]">{hint}</p>}
+          {error && <p className="text-sm text-red-700">{error}</p>}
         </div>
       </div>
       <input ref={inputRef} type="file" accept="image/png,image/jpeg,image/webp,image/gif" className="hidden" onChange={(e) => upload(e.target.files?.[0])} />
@@ -397,7 +397,7 @@ export default function AssessmentEditor({ initial }) {
           {form.questions.map((q, qi) => (
             <Card key={q.key} className="p-5 sm:p-6">
               <div className="mb-4 flex items-center justify-between gap-3">
-                <span className="text-xs font-semibold uppercase tracking-wider text-[#A67539]">Question {qi + 1}</span>
+                <span className="text-sm font-semibold uppercase tracking-wider text-[#A67539]">Question {qi + 1}</span>
                 <div className="flex items-center">
                   <IconBtn label="Move up" onClick={() => update((f) => ({ questions: move(f.questions, qi, -1) }))} disabled={qi === 0}>
                     <ArrowUp className="h-4 w-4" />
@@ -437,7 +437,7 @@ export default function AssessmentEditor({ initial }) {
 
               {q.type === "choice" ? (
                 <div className="mt-4 space-y-2">
-                  <div className="hidden grid-cols-[1fr_220px_32px] gap-2 text-xs font-semibold uppercase tracking-wider text-[#5C574F] sm:grid">
+                  <div className="hidden grid-cols-[1fr_220px_32px] gap-2 text-sm font-semibold uppercase tracking-wider text-[#5C574F] sm:grid">
                     <span>Answer options</span>
                     <span>Counts towards</span>
                   </div>

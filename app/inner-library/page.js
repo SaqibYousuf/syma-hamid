@@ -30,7 +30,7 @@ export default async function InnerLibraryPage({ searchParams }) {
       <LibraryHero />
       <BookBanner />
       <ReflectionsBrowser articles={summaries} initialCategory={typeof category === "string" ? category : "all"} />
-      <SubscribeSection />
+      {/* <SubscribeSection /> */}
     </div>
   );
 }

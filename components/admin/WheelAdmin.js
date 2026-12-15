@@ -111,8 +111,8 @@ function EmotionsTab({ initial }) {
                         </Link>
                         {e.is_active ? <Badge tone="green">On the wheel</Badge> : <Badge tone="amber">Hidden</Badge>}
                       </div>
-                      <p className="mt-0.5 line-clamp-2 text-xs text-[#8A8478]">{e.description}</p>
-                      <p className="mt-0.5 text-xs text-[#8A8478]">
+                      <p className="mt-0.5 line-clamp-2 text-sm text-[#8A8478]">{e.description}</p>
+                      <p className="mt-0.5 text-sm text-[#8A8478]">
                         {e.feeling_count} feelings ·{" "}
                         <Link href={`/admin/wheel/reflections?emotion=${e.id}`} className="hover:underline">
                           {e.reflection_count} reflections
@@ -140,7 +140,7 @@ function EmotionsTab({ initial }) {
       </div>
 
       <Card className="h-fit p-5 lg:sticky lg:top-6">
-        <p className="mb-4 text-xs font-semibold uppercase tracking-wider text-[#8A8478]">Preview</p>
+        <p className="mb-4 text-sm font-semibold uppercase tracking-wider text-[#8A8478]">Preview</p>
         {preview.length > 0 ? (
           <div className="flex justify-center">
             <EmotionWheel emotions={preview} selectedId={null} onSelect={() => {}} className="w-[min(260px,100%)]" />
@@ -148,7 +148,7 @@ function EmotionsTab({ initial }) {
         ) : (
           <p className="text-sm text-[#8A8478]">No emotions are switched on.</p>
         )}
-        <p className="mt-4 text-xs text-[#8A8478]">The wheel goes clockwise from the top in the order of the list.</p>
+        <p className="mt-4 text-sm text-[#8A8478]">The wheel goes clockwise from the top in the order of the list.</p>
       </Card>
     </div>
   );
@@ -240,7 +240,7 @@ function NeedsTab({ initial }) {
                 <Input value={n.core_need} onChange={(e) => set(i, { core_need: e.target.value })} placeholder="To feel seen and understood" />
               </Field>
               <div className="flex items-center gap-3 pb-2">
-                <label className="flex cursor-pointer items-center gap-1.5 text-xs text-[#5C574F]">
+                <label className="flex cursor-pointer items-center gap-1.5 text-sm text-[#5C574F]">
                   <input type="checkbox" checked={n.is_active} onChange={(e) => set(i, { is_active: e.target.checked })} className="accent-[#1C2E22]" />
                   Show
                 </label>

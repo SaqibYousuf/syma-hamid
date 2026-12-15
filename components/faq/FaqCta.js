@@ -50,7 +50,7 @@ export default function FaqCta({ href = "/contact" }) {
           <h2 className="mt-3 font-cormorant text-3xl font-medium leading-tight text-[#223329] sm:text-4xl">
             Begin with a conversation.
           </h2>
-          <p className="mt-3 max-w-md text-[15px] leading-7 text-[#575147]">
+          <p className="mt-3 max-w-md text-base leading-7 text-[#575147]">
             If your question isn&apos;t answered here, you are welcome to get in touch.
           </p>
         </div>

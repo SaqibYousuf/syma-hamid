@@ -59,7 +59,7 @@ export default function PatternProfilesView({ profiles = [], onBack, onSelect })
                   <div className="flex min-w-0 flex-col">
                     <h3 className="font-cormorant text-base font-semibold leading-snug text-[#1F241E] sm:text-lg">{profile.title}</h3>
                     {profile.short_description && (
-                      <p className="text-xs font-light leading-normal text-[#5C574F] sm:text-sm">{profile.short_description}</p>
+                      <p className="text-sm font-light leading-normal text-[#5C574F] sm:text-sm">{profile.short_description}</p>
                     )}
                   </div>
                 </div>

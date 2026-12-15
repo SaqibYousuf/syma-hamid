@@ -13,7 +13,7 @@ const pillars = [
 
 function Journey() {
   return (
-    <section className="bg-[#FFF6E2] lg:py-20 relative isolate ">
+    <section className="bg-[#FFF6E2]  relative isolate ">
       <Image fill src="/images/howWork-bg.png" alt="" sizes="100vw" className="-z-10 object-cover object-right xl:object-center" />
       <Container>
         <div>

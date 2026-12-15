@@ -45,7 +45,7 @@ export default function AssessmentQuestion({
             <span className="font-semibold">{totalQuestions}</span>
           </p>
 
-          <p className="shrink-0 font-avenir text-xs text-[#A2A3A7] sm:text-sm">{Math.round(progress)}%</p>
+          <p className="shrink-0 font-avenir text-sm text-[#A2A3A7] sm:text-sm">{Math.round(progress)}%</p>
         </div>
 
         <div

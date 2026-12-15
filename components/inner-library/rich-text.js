@@ -40,7 +40,7 @@ export function PullQuote({ children }) {
   );
 }
 
-const pClass = "mb-4 font-avenir text-[15px] leading-[1.75] text-[#4A3F35] sm:text-base";
+const pClass = "mb-4 font-avenir text-base leading-[1.75] text-[#4A3F35] sm:text-base";
 
 /** Renders blocks; `dropCap` styles the first letter of the first paragraph */
 export default function RichText({ text, dropCap = false }) {
@@ -57,7 +57,7 @@ export default function RichText({ text, dropCap = false }) {
       return (
         <ul key={i} className="mb-5 space-y-2.5 pl-1">
           {b.items.map((item, j) => (
-            <li key={j} className="flex items-start gap-3 font-avenir text-[15px] leading-[1.6] text-[#4A3F35] sm:text-base">
+            <li key={j} className="flex items-start gap-3 font-avenir text-base leading-[1.6] text-[#4A3F35] sm:text-base">
               <StarBullet className="mt-[7px]" />
               <span>
                 <Inline text={item} />

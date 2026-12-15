@@ -16,17 +16,17 @@ export default function ServicesHero() {
 
       <div className="relative z-10 mx-auto w-full max-w-7xl px-5 py-14 sm:px-8 sm:py-14 lg:px-16">
         <div className="max-w-2xl">
-          {/* <span className="block font-avenir text-xs font-medium uppercase tracking-[0.25em] text-[#1C2E22] sm:text-sm">
+          {/* <span className="block font-avenir text-sm font-medium uppercase tracking-[0.25em] text-[#1C2E22] sm:text-sm">
             Services
           </span> */}
 
-          <h1 className="font-cormorant text-5xl font-semibold text-[#1C2E22] sm:text-6xl lg:text-[76px] \">
+          <h1 className="font-cormorant text-5xl font-semibold text-[#1C2E22] sm:text-6xl lg:text-[76px] mb-4">
             Ways we can
             <br />
             work together.
           </h1>
 
-          <p className="max-w-xl font-avenir text-base font-normal leading-7 text-[#1C2E22] sm:text-lg sm:leading-8 lg:text-xl">
+          <p className="max-w-xl [text-shadow:1px_1px_white] font-avenir text-base font-normal leading-7 text-[#1C2E22] sm:text-lg sm:leading-8 lg:text-xl">
             Whether you are navigating a specific difficulty, seeking greater
             clarity, or ready for deeper personal transformation, my work
             begins with understanding where you are and what you want to

@@ -29,7 +29,7 @@ export default function ImageField({ label, value, onChange, hint, previewClass 
 
   return (
     <div>
-      <span className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-[#5C574F]">{label}</span>
+      <span className="mb-1.5 block text-sm font-semibold uppercase tracking-wider text-[#5C574F]">{label}</span>
       <div className="flex items-start gap-3">
         <div className={cx("relative flex shrink-0 items-center justify-center overflow-hidden rounded-xl border border-dashed border-[#D9CFBD] bg-[#FBF8F3]", previewClass)}>
           {value ? (
@@ -50,9 +50,9 @@ export default function ImageField({ label, value, onChange, hint, previewClass 
               </Button>
             )}
           </div>
-          <Input value={value || ""} onChange={(e) => onChange(e.target.value)} placeholder="/images/... or https://..." className="h-8 text-xs" />
-          {hint && <p className="text-xs text-[#8A8478]">{hint}</p>}
-          {error && <p className="text-xs text-red-700">{error}</p>}
+          <Input value={value || ""} onChange={(e) => onChange(e.target.value)} placeholder="/images/... or https://..." className="h-8 text-sm" />
+          {hint && <p className="text-sm text-[#8A8478]">{hint}</p>}
+          {error && <p className="text-sm text-red-700">{error}</p>}
         </div>
       </div>
       <input ref={inputRef} type="file" accept="image/png,image/jpeg,image/webp,image/gif" className="hidden" onChange={(e) => upload(e.target.files?.[0])} />

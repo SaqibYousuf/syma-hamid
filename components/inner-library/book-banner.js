@@ -28,7 +28,7 @@ export default function BookBanner() {
           <Eyebrow>{BOOK.eyebrow}</Eyebrow>
           <h2 className="mt-3 font-cormorant text-[40px] font-medium leading-[1.05] text-[#2B2118] sm:text-[52px]">{BOOK.title}</h2>
           <p className="mt-1 font-cormorant text-[22px] text-[#3A2C20] sm:text-[24px]">{BOOK.tagline}</p>
-          <p className="mt-4 max-w-[560px] font-avenir text-[15px] leading-[1.7] text-[#4A3F35]">{BOOK.description}</p>
+          <p className="mt-4 max-w-[560px] font-avenir text-base leading-[1.7] text-[#4A3F35]">{BOOK.description}</p>
           <p className="mt-6 font-avenir text-[11px] font-semibold uppercase tracking-[3px] text-[#3A2C20]">
             Publication anticipated <span className="mx-1.5 text-[#A67539]">·</span> {BOOK.publication}
           </p>

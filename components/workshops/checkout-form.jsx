@@ -29,11 +29,11 @@ function Field({ label, error, className = "", ...props }) {
       <input
         {...props}
         aria-invalid={!!error}
-        className={`h-11 w-full rounded-lg border bg-white px-3.5 text-[15px] text-[#223329] outline-none transition placeholder:text-[#A39E90] focus:ring-2 ${
+        className={`h-11 w-full rounded-lg border bg-white px-3.5 text-base text-[#223329] outline-none transition placeholder:text-[#A39E90] focus:ring-2 ${
           error ? "border-red-400 focus:ring-red-200" : "border-[#DDD5C5] focus:border-[#223329] focus:ring-[#223329]/15"
         }`}
       />
-      {error && <span className="mt-1 block text-xs text-red-600">{error}</span>}
+      {error && <span className="mt-1 block text-sm text-red-600">{error}</span>}
     </label>
   );
 }
@@ -42,11 +42,66 @@ function Section({ step, title, children }) {
   return (
     <section className="rounded-2xl border border-[#E6DFD0] bg-[#FBF8F2] p-5 sm:p-7">
       <h2 className="flex items-center gap-3 font-cormorant text-2xl font-semibold text-[#223329]">
-        <span className="flex size-7 items-center justify-center rounded-full bg-[#223329] font-avenir text-xs text-white">{step}</span>
+        <span className="flex size-7 items-center justify-center rounded-full bg-[#223329] font-avenir text-sm text-white">{step}</span>
         {title}
       </h2>
       <div className="mt-5">{children}</div>
     </section>
+  );
+}
+
+function BankDetails() {
+  const details = [
+    { label: "Account Title", value: "Syma Hamid" },
+    { label: "Account Number", value: "087354752-01" },
+    { label: "IBAN", value: "PK44SCBL0000008735475201" },
+    { label: "Bank Name", value: "Standard Chartered Bank" },
+  ];
+
+  return (
+    <div className="mt-5 rounded-xl bg-[#F1EBDF] p-5 sm:p-6">
+      <div className="grid grid-cols-1 items-center gap-6 sm:grid-cols-[140px_1fr]">
+
+        {/* QR Code */}
+        <div className="flex flex-col items-center">
+          <div className="flex h-[130px] w-[130px] items-center justify-center rounded-lg bg-white p-2">
+            <img
+              src="/images/Bank-QR.jpeg"
+              alt="Bank payment QR Code"
+              className="h-full w-full object-contain"
+            />
+          </div>
+          <p className="mt-2 text-[10px] font-medium uppercase tracking-widest text-[#A8875A]">
+            Scan to Pay
+          </p>
+        </div>
+
+        {/* Bank Details */}
+        <div className="min-w-0">
+          <h4 className="mb-4 font-cormorant text-2xl font-medium text-[#1C2E22]">
+            Bank Account Details
+          </h4>
+
+          <div className="space-y-3">
+            {details.map((item) => (
+              <div
+                key={item.label}
+                className="flex flex-col gap-1 border-b border-[#C9B48E]/40 pb-2 last:border-0 sm:flex-row sm:items-center sm:justify-between"
+              >
+                <span className="text-[11px] font-medium uppercase tracking-wider text-[#A8875A]">
+                  {item.label}
+                </span>
+
+                <span className="break-all text-sm font-medium text-[#5A5649] sm:text-right">
+                  {item.value}
+                </span>
+              </div>
+            ))}
+          </div>
+        </div>
+
+      </div>
+    </div>
   );
 }
 
@@ -56,7 +111,7 @@ function CopyValue({ label, value }) {
   return (
     <div className="flex items-center justify-between gap-3 py-1.5">
       <div className="min-w-0">
-        <p className="text-xs text-[#8A8578]">{label}</p>
+        <p className="text-sm text-[#8A8578]">{label}</p>
         <p className="break-all font-medium text-[#223329]">{value}</p>
       </div>
       <button
@@ -67,7 +122,7 @@ function CopyValue({ label, value }) {
             setTimeout(() => setCopied(false), 1500);
           });
         }}
-        className="inline-flex shrink-0 cursor-pointer items-center gap-1 rounded-full border border-[#DDD5C5] px-2.5 py-1 text-xs text-[#5A5649] transition hover:bg-white"
+        className="inline-flex shrink-0 cursor-pointer items-center gap-1 rounded-full border border-[#DDD5C5] px-2.5 py-1 text-sm text-[#5A5649] transition hover:bg-white"
       >
         <Copy className="size-3" /> {copied ? "Copied" : "Copy"}
       </button>
@@ -75,25 +130,25 @@ function CopyValue({ label, value }) {
   );
 }
 
-function BankDetails({ bank, amount, reference }) {
-  if (!bank) {
-    return (
-      <p className="text-sm leading-relaxed text-[#5A5649]">
-        Our team will share the bank account details with you by email or phone shortly.
-      </p>
-    );
-  }
-  return (
-    <div className="divide-y divide-[#E6DFD0]">
-      <CopyValue label="Bank" value={bank.bankName} />
-      <CopyValue label="Account title" value={bank.accountTitle} />
-      <CopyValue label="Account number" value={bank.accountNumber} />
-      <CopyValue label="IBAN" value={bank.iban} />
-      {amount ? <CopyValue label="Amount" value={formatPrice(amount)} /> : null}
-      {reference ? <CopyValue label="Payment reference" value={reference} /> : null}
-    </div>
-  );
-}
+// function BankDetails({ bank, amount, reference }) {
+//   if (!bank) {
+//     return (
+//       <p className="text-sm leading-relaxed text-[#5A5649]">
+//         Our team will share the bank account details with you by email or phone shortly.
+//       </p>
+//     );
+//   }
+//   return (
+//     <div className="divide-y divide-[#E6DFD0]">
+//       <CopyValue label="Bank" value={bank.bankName} />
+//       <CopyValue label="Account title" value={bank.accountTitle} />
+//       <CopyValue label="Account number" value={bank.accountNumber} />
+//       <CopyValue label="IBAN" value={bank.iban} />
+//       {amount ? <CopyValue label="Amount" value={formatPrice(amount)} /> : null}
+//       {reference ? <CopyValue label="Payment reference" value={reference} /> : null}
+//     </div>
+//   );
+// }
 
 /* ---------------- form ---------------- */
 
@@ -152,7 +207,7 @@ export default function CheckoutForm({ workshop, bank }) {
         <div className="mx-auto max-w-lg rounded-2xl border border-[#E6DFD0] bg-[#FBF8F2] p-6 text-center shadow-sm sm:p-8">
           <CheckCircle2 className="mx-auto size-14 text-[#223329]" strokeWidth={1.5} />
           <h1 className="mt-4 font-cormorant text-3xl font-semibold text-[#223329]">Booking received</h1>
-          <p className="mt-3 text-[15px] leading-relaxed text-[#5A5649]">
+          <p className="mt-3 text-base leading-relaxed text-[#5A5649]">
             Your {order.seats > 1 ? `${order.seats} seats are` : "seat is"} held for 24 hours. Please transfer{" "}
             <strong className="text-[#223329]">{formatPrice(order.total)}</strong> using the details below and add your reference{" "}
             <strong className="font-mono text-[#223329]">{order.reference}</strong>. Your booking is confirmed once the payment is received.
@@ -233,7 +288,7 @@ export default function CheckoutForm({ workshop, bank }) {
                       value={form.notes}
                       onChange={set("notes")}
                       maxLength={2000}
-                      className="w-full resize-none rounded-lg border border-[#DDD5C5] bg-white px-3.5 py-2.5 text-[15px] outline-none transition focus:border-[#223329] focus:ring-2 focus:ring-[#223329]/15"
+                      className="w-full resize-none rounded-lg border border-[#DDD5C5] bg-white px-3.5 py-2.5 text-base outline-none transition focus:border-[#223329] focus:ring-2 focus:ring-[#223329]/15"
                     />
                   </label>
                 </div>
@@ -244,10 +299,7 @@ export default function CheckoutForm({ workshop, bank }) {
                   <Landmark className="size-4 shrink-0" />
                   Bank transfer
                 </div>
-                <p className="mt-5 rounded-xl bg-[#F1EBDF] p-4 text-sm leading-relaxed text-[#5A5649]">
-                  After you confirm, you will see our bank details and your booking reference. Your seat is held for 24 hours and confirmed once the
-                  transfer is received.
-                </p>
+                <BankDetails bank={bank} amount={total} reference={null} />
               </Section>
             </div>
 
@@ -261,7 +313,7 @@ export default function CheckoutForm({ workshop, bank }) {
                   <div className="min-w-0">
                     {workshop.series && <p className="text-[11px] font-medium uppercase tracking-[0.2em] text-[#223329]/70">{workshop.series}</p>}
                     <h2 className="mt-1 line-clamp-3 font-cormorant text-xl font-semibold leading-snug text-[#223329]">{workshop.title}</h2>
-                    {workshop.host && <p className="mt-1 text-xs text-[#5A5649]">with {workshop.host}</p>}
+                    {workshop.host && <p className="mt-1 text-sm text-[#5A5649]">with {workshop.host}</p>}
                   </div>
                 </div>
 
@@ -310,7 +362,7 @@ export default function CheckoutForm({ workshop, bank }) {
                       </button>
                     </div>
                   </div>
-                  {workshop.seatsLeft <= 5 && <p className="-mt-2 text-right text-xs text-[#A67539]">Only {workshop.seatsLeft} seats left</p>}
+                  {workshop.seatsLeft <= 5 && <p className="-mt-2 text-right text-sm text-[#A67539]">Only {workshop.seatsLeft} seats left</p>}
                   <div className="flex justify-between text-sm text-[#5A5649]">
                     <span>
                       {formatPrice(workshop.price)} × {seats}
@@ -322,11 +374,11 @@ export default function CheckoutForm({ workshop, bank }) {
                     <span className="font-cormorant text-3xl font-semibold text-[#223329]">{formatPrice(total)}</span>
                   </div>
 
-                  <label className="flex items-start gap-2.5 text-xs leading-relaxed text-[#5A5649]">
+                  <label className="flex items-start gap-2.5 text-sm leading-relaxed text-[#5A5649]">
                     <input type="checkbox" checked={form.agree} onChange={set("agree")} className="mt-0.5 size-4 accent-[#223329]" />
                     I understand seats are reserved in advance and walk-ins are not accepted.
                   </label>
-                  {errors.agree && <p className="-mt-2 text-xs text-red-600">{errors.agree}</p>}
+                  {errors.agree && <p className="-mt-2 text-sm text-red-600">{errors.agree}</p>}
                   {errors.form && (
                     <p role="alert" className="text-sm text-red-600">
                       {errors.form}
@@ -346,7 +398,7 @@ export default function CheckoutForm({ workshop, bank }) {
                       "Confirm booking"
                     )}
                   </button>
-                  {contactLine && <p className="text-center text-xs text-[#8A8578]">Questions? {contactLine}</p>}
+                  {contactLine && <p className="text-center text-sm text-[#8A8578]">Questions? {contactLine}</p>}
                 </div>
               </div>
             </aside>

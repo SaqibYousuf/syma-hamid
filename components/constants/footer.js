@@ -67,7 +67,7 @@ function Footer() {
 
           <div className="mt-8  border-t border-t-[#A6753980]">
             <div className="flex items-center justify-center py-5">
-              <p className="flex items-center gap-2 text-center font-avenir text-xs font-normal uppercase text-white sm:gap-3">
+              <p className="flex items-center gap-2 text-center font-avenir text-sm font-normal uppercase text-white sm:gap-3">
                 <CopyrightIcon color="#A67539" className="h-3 w-3 " />
                 {year} Syma Hamid. All rights reserved.
               </p>

@@ -29,7 +29,7 @@ export default function SubscribeSection() {
         <div>
           <Eyebrow className="text-[#D9B077]">Stay connected</Eyebrow>
           <h2 className="mt-3 font-cormorant text-[38px] font-medium leading-[1.1] text-[#F3E7D3] sm:text-[46px]">Be part of the journey.</h2>
-          <p className="mt-3 max-w-[420px] font-avenir text-[15px] leading-[1.7] text-[#E4D5BE]/90 sm:text-base">
+          <p className="mt-3 max-w-[420px] font-avenir text-base leading-[1.7] text-[#E4D5BE]/90 sm:text-base">
             Receive new reflections and updates on The Alchemy of Self as publication approaches.
           </p>
         </div>
@@ -51,11 +51,11 @@ export default function SubscribeSection() {
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 placeholder="Your email address"
-                className="min-w-0 flex-1 bg-transparent px-5 py-4 font-avenir text-[15px] text-[#F3E7D3] outline-none placeholder:text-[#E4D5BE]/60"
+                className="min-w-0 flex-1 bg-transparent px-5 py-4 font-avenir text-base text-[#F3E7D3] outline-none placeholder:text-[#E4D5BE]/60"
               />
               <button
                 type="submit"
-                className="inline-flex cursor-pointer items-center justify-center gap-3 bg-gradient-to-b from-[#E2BC85] to-[#C99A5B] px-8 py-4 font-avenir text-xs font-semibold uppercase tracking-[2.5px] text-[#2B2118] transition hover:from-[#D9AF74] hover:to-[#B9884A]"
+                className="inline-flex cursor-pointer items-center justify-center gap-3 bg-gradient-to-b from-[#E2BC85] to-[#C99A5B] px-8 py-4 font-avenir text-sm font-semibold uppercase tracking-[2.5px] text-[#2B2118] transition hover:from-[#D9AF74] hover:to-[#B9884A]"
               >
                 Subscribe <ArrowRight className="h-4 w-4" />
               </button>

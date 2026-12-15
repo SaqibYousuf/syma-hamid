@@ -115,7 +115,7 @@ export default function ReflectionsBrowser({ articles, initialCategory = "all" }
         ) : (
           <div className="mt-10 border border-dashed border-[#CDB592] px-6 py-14 text-center">
             <p className="font-cormorant text-[26px] italic text-[#3A2C20]">New reflections are on their way.</p>
-            <p className="mt-2 font-avenir text-[15px] text-[#6A5B4C]">
+            <p className="mt-2 font-avenir text-base text-[#6A5B4C]">
               {query ? "No articles match your search." : "Articles for this topic will be published soon."}
             </p>
             <button
@@ -124,7 +124,7 @@ export default function ReflectionsBrowser({ articles, initialCategory = "all" }
                 setQuery("");
                 selectCategory("all");
               }}
-              className="mt-5 cursor-pointer font-avenir text-xs font-semibold uppercase tracking-[2.5px] text-[#A67539] hover:text-[#7A5226]"
+              className="mt-5 cursor-pointer font-avenir text-sm font-semibold uppercase tracking-[2.5px] text-[#A67539] hover:text-[#7A5226]"
             >
               View all articles
             </button>

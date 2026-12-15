@@ -31,7 +31,7 @@ export default function AssessmentDetailsForm({ initial, submitting, error, onBa
       </div>
 
       <form onSubmit={handleSubmit} noValidate className="relative z-10 flex flex-1 flex-col px-4 py-5 sm:px-8 sm:py-8 md:px-10 md:py-9 lg:px-12 lg:py-10">
-        <p className="pr-10 font-avenir text-xs font-medium uppercase tracking-[2px] text-[#1C2E22]/70 sm:text-sm">Almost there</p>
+        <p className="pr-10 font-avenir text-sm font-medium uppercase tracking-[2px] text-[#1C2E22]/70 sm:text-sm">Almost there</p>
         <h2 className="mt-3 font-cormorant text-[clamp(1.75rem,5vw,3.08rem)] font-semibold leading-[1.12] text-[#1C2E22]">
           Where should we send your insights?
         </h2>
@@ -55,7 +55,7 @@ export default function AssessmentDetailsForm({ initial, submitting, error, onBa
               aria-describedby="assessment-name-error"
             />
             {touched && nameError && (
-              <p id="assessment-name-error" className="mt-1 text-xs text-red-700">
+              <p id="assessment-name-error" className="mt-1 text-sm text-red-700">
                 {nameError}
               </p>
             )}
@@ -76,7 +76,7 @@ export default function AssessmentDetailsForm({ initial, submitting, error, onBa
               aria-describedby="assessment-email-error"
             />
             {touched && emailError && (
-              <p id="assessment-email-error" className="mt-1 text-xs text-red-700">
+              <p id="assessment-email-error" className="mt-1 text-sm text-red-700">
                 {emailError}
               </p>
             )}

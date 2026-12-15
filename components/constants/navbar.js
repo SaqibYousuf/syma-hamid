@@ -36,6 +36,26 @@ function Navbar() {
   if (isAdmin) return null;
 
   return (
+    <>
+    <section className="overflow-hidden border-y border-[#C5A66A]/40 bg-[#F8F1E7] py-2">
+  <div className="flex w-max animate-marquee items-center gap-8 whitespace-nowrap">
+    {Array.from({ length: 4 }).map((_, i) => (
+      <div key={i} className="flex items-center gap-8">
+        <span className="font-serif text-lg italic text-[#173D2A]">
+          The Alchemy of Self
+        </span>
+
+        <span className="text-2xl text-[#B18A4A]">✦</span>
+
+        <span className="font-serif text-lg uppercase tracking-[0.12em] text-[#B18A4A]">
+          Book Launching Soon
+        </span>
+
+        <span className="text-2xl text-[#B18A4A]">✦</span>
+      </div>
+    ))}
+  </div>
+</section>
     <header className="sticky top-0 z-40 bg-[#FBF8F3]/95 backdrop-blur supports-[backdrop-filter]:bg-[#FBF8F3]/85">
       <div className="px-4 md:px-6">
         <div className="mx-auto flex max-w-[1720px] items-center justify-between gap-4 py-3 lg:py-4">
@@ -43,7 +63,7 @@ function Navbar() {
             <Image src="/images/logo.png" alt="Dr. Syma Hamid" width={275} height={53} priority className="h-9 w-auto sm:h-[42px] 2xl:h-[50px]" />
           </Link>
 
-          <nav aria-label="Main" className="hidden items-center justify-center gap-4 xl:flex">
+          <nav aria-label="Main" className="hidden items-center justify-center 2xl:gap-4 gap-2 xl:flex">
             {NAV_LINKS.map((link) => {
               const active = isActive(pathname, link.href);
               return (
@@ -116,6 +136,7 @@ function Navbar() {
         </nav>
       </div>
     </header>
+    </>
   );
 }
 

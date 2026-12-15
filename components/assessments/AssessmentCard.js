@@ -29,7 +29,7 @@ function AssessmentCard({ assessment, number, handleClick }) {
                     {assessment.title}
                 </h3>
 
-                <p className="mt-1.5 font-avenir text-[14px] font-normal leading-[135%] tracking-normal text-[#1C2E22]">
+                <p className="mt-1.5 font-avenir text-base font-normal leading-[135%] tracking-normal text-[#1C2E22]">
                     {assessment.description}
                 </p>
 

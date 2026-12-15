@@ -96,14 +96,14 @@ export default async function ReflectionsPage({ searchParams }) {
                   {r.need_label && <Badge tone="gold">Needs {r.need_label.toLowerCase()}</Badge>}
                 </div>
                 <div className="flex items-center gap-2">
-                  <span className="text-xs text-[#8A8478]">{formatDate(r.created_at)}</span>
+                  <span className="text-sm text-[#8A8478]">{formatDate(r.created_at)}</span>
                   <DeleteReflectionButton id={r.id} />
                 </div>
               </div>
               {r.statement && <p className="mt-2 text-sm italic text-[#5C574F]">“{r.statement}”</p>}
               <p className="mt-3 whitespace-pre-line rounded-xl bg-[#FBF8F3] p-4 text-sm leading-relaxed">{r.reflection}</p>
               {r.layers.length > 0 && (
-                <dl className="mt-3 grid gap-2 text-xs sm:grid-cols-4">
+                <dl className="mt-3 grid gap-2 text-sm sm:grid-cols-4">
                   {r.layers.map((l) => (
                     <div key={l.title}>
                       <dt className="font-semibold uppercase tracking-wider text-[#8A8478]">{l.title}</dt>

@@ -167,7 +167,7 @@ export default function EmotionEditor({ initial, defaultStatements = [] }) {
               </div>
             </Field>
             <div className="sm:col-span-2">
-              <span className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-[#5C574F]">Icon</span>
+              <span className="mb-1.5 block text-sm font-semibold uppercase tracking-wider text-[#5C574F]">Icon</span>
               <IconSelect value={form.icon} onChange={(icon) => update({ icon })} color={form.color} />
             </div>
             <Field label="Description" hint="Shown under the emotion name (step 2)" className="sm:col-span-2">
@@ -236,7 +236,7 @@ export default function EmotionEditor({ initial, defaultStatements = [] }) {
                   <button
                     type="button"
                     onClick={() => setFeeling(i, { open: !f.open })}
-                    className="inline-flex cursor-pointer items-center gap-1 whitespace-nowrap rounded-lg px-2 py-1.5 text-xs font-medium text-[#5C574F] hover:bg-black/5"
+                    className="inline-flex cursor-pointer items-center gap-1 whitespace-nowrap rounded-lg px-2 py-1.5 text-sm font-medium text-[#5C574F] hover:bg-black/5"
                     aria-expanded={f.open}
                   >
                     Details <ChevronDown className={cx("h-3.5 w-3.5 transition-transform", f.open && "rotate-180")} />
@@ -281,7 +281,7 @@ export default function EmotionEditor({ initial, defaultStatements = [] }) {
                           placeholder="One option per line"
                         />
                       ) : (
-                        <p className="mt-2 text-xs text-[#8A8478]">Uses the default options: {defaultStatements.join(" · ")}</p>
+                        <p className="mt-2 text-sm text-[#8A8478]">Uses the default options: {defaultStatements.join(" · ")}</p>
                       )}
                     </div>
                     <Field label="Insight (override)" className="sm:col-span-2">

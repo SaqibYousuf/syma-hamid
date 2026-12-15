@@ -74,11 +74,11 @@ export default function WorkshopsTable({ initial, today }) {
                     {past ? <Badge>Past</Badge> : w.is_published ? <Badge tone="green">Published</Badge> : <Badge tone="amber">Draft</Badge>}
                     {!past && w.seats_left === 0 && <Badge tone="gold">Sold out</Badge>}
                   </div>
-                  <p className="mt-1 text-xs text-[#8A8478]">
+                  <p className="mt-1 text-sm text-[#8A8478]">
                     {formatWorkshopDate(w.event_date)}
                     {w.start_time ? ` · ${formatTimeRange(w.start_time, w.end_time)}` : ""} · {formatPrice(w.price)}
                   </p>
-                  <p className="mt-0.5 text-xs text-[#8A8478]">
+                  <p className="mt-0.5 text-sm text-[#8A8478]">
                     {w.seats_taken} / {w.total_seats} seats booked ·{" "}
                     <Link href={`/admin/orders?workshop=${w.id}`} className="hover:underline">
                       {w.order_count} orders

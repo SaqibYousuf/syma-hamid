@@ -42,7 +42,7 @@ export function WorkshopCard({ workshop: w }) {
         </p>
 
         <div className="mt-auto flex items-center justify-between gap-3 pt-4">
-          <p className="text-[15px] font-semibold text-[#223329]">{formatPrice(w.price)}</p>
+          <p className="text-base font-semibold text-[#223329]">{formatPrice(w.price)}</p>
           <span
             className={`inline-flex h-10 items-center gap-1.5 rounded-full px-5 text-sm font-medium transition ${
               soldOut

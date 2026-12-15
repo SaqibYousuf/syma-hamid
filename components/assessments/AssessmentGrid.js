@@ -26,11 +26,11 @@ export default function AssessmentGrid({ assessments = [], loadError = false, in
   };
 
   return (
-    <section className="bg-[#f5efe2] py-7 sm:py-8 md:py-9">
+    <section className="bg-[#f5efe2] ">
       <Container>
-        <h2 className="mb-5 text-center text-[9px] font-medium uppercase tracking-[0.18em] text-[#303c33] sm:mb-6 sm:text-[10px]">
+        {/* <h2 className="mb-5 text-center text-[9px] font-medium uppercase tracking-[0.18em] text-[#303c33] sm:mb-6 sm:text-[10px]">
           self reflections
-        </h2>
+        </h2> */}
 
         {loadError ? (
           <p className="mx-auto max-w-md text-center font-avenir text-base text-[#465149]">
@@ -39,7 +39,7 @@ export default function AssessmentGrid({ assessments = [], loadError = false, in
         ) : assessments.length === 0 ? (
           <p className="mx-auto max-w-md text-center font-avenir text-base text-[#465149]">New assessments are coming soon.</p>
         ) : (
-          <div className="max-w-7xl mx-auto grid grid-cols-1 gap-3 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-3 lg:gap-6">
+          <div className="max-w-7xl mx-auto grid grid-cols-1 gap-3 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-3 lg:gap-3">
             {assessments.map((assessment, index) => (
               <AssessmentCard
                 key={assessment.id}

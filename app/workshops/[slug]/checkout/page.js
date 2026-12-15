@@ -33,7 +33,7 @@ export default async function CheckoutPage({ params }) {
         <h1 className="font-cormorant text-3xl font-semibold text-[#223329]">
           {loadError ? "Something went wrong" : "Workshop not found"}
         </h1>
-        <p className="max-w-md text-[15px] text-[#5A5649]">
+        <p className="max-w-md text-base text-[#5A5649]">
           {loadError ? "Please refresh the page or try again in a few minutes." : "This workshop may have ended or is no longer available."}
         </p>
         <Link href="/workshops" className="text-[#223329] underline underline-offset-4">

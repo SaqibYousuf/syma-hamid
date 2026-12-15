@@ -77,7 +77,7 @@ export default function AdminShell({ username, children }) {
         </Link>
       </nav>
       <div className="border-t border-white/10 p-3">
-        <div className="px-3 pb-2 text-xs text-[#E9E4D8]/60">
+        <div className="px-3 pb-2 text-sm text-[#E9E4D8]/60">
           Signed in as <span className="font-semibold text-[#E9E4D8]">{username}</span>
         </div>
         <button

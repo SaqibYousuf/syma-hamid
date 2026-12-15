@@ -15,13 +15,13 @@ const contactDetails = [
         icon: MapPin,
         title: "Location",
         lines: ["Sector F-11,", "Islamabad, Pakistan"],
-        href:""
+        href: ""
     },
     {
         icon: Monitor,
         title: "Consultations Formats",
         lines: ["Flexible in-person", "and virtual options tailored to your needs."],
-        href:''
+        href: ''
     },
     {
         icon: Mail,
@@ -33,7 +33,7 @@ const contactDetails = [
         icon: Phone,
         title: "Phone / WhatsApp",
         lines: ["+92 339 5166216", "(Dedicated to appointment inquiries and scheduling)"],
-        href: "tel:+923395166216",
+        href: "https://wa.me/923395166216",
     },
 ];
 
@@ -70,20 +70,20 @@ export default function ContactSection() {
 
                     <div className="relative mx-auto max-w-5xl">
                         {/* Contact label */}
-               
+
 
                         {/* Main heading */}
-                        <h2 className="mt-2  font-cormorant text-3xl text-[#1c2e22] font-semibold leading-[1.05] capitalize sm:text-5xl lg:text-[80px] lg:leading-21">
-                            Begin the <br/> conversation
+                        <h2 className="mt-2 [text-shadow:1px_1px_white] font-cormorant text-3xl text-[#1c2e22] font-semibold leading-[1.05] capitalize sm:text-5xl lg:text-[80px] lg:leading-21">
+                            Begin the <br /> conversation
                         </h2>
 
                         {/* Description */}
-                        <p className="mt-3 max-w-md font-urbanist text-[20px] font-medium leading-9 tracking-normal text-[#1c2e22]">
+                        <p className="mt-3 [text-shadow:1px_1px_white] max-w-md font-urbanist text-[20px] font-medium leading-9 tracking-normal text-[#1c2e22]">
                             Taking the first step is often the most important. If you have questions, need more
-information, or wish to reserve a session, please feel free to reach out.
+                            information, or wish to reserve a session, please feel free to reach out.
                         </p>
 
-                      
+
 
 
                         {/* Contact details and form */}
@@ -108,7 +108,7 @@ information, or wish to reserve a session, please feel free to reach out.
                                                     {item.title}
                                                 </h3>
 
-                                                <p className="mt-1 font-urbanist text-xs font-normal leading-[1.45] text-[#575147] sm:text-sm">
+                                                <p className="mt-1 font-urbanist text-sm font-normal leading-[1.45] text-[#575147] sm:text-sm">
                                                     {item.lines.map((line, index) => (
                                                         <span key={index} className="block">
                                                             {line}
@@ -130,7 +130,7 @@ information, or wish to reserve a session, please feel free to reach out.
                                 className="border border-[#D9CDBA] bg-[#F0E7D9]/70 p-4 sm:p-5"
                             >
                                 <div className="mb-3 flex items-center gap-3">
-                                    <h3 className="whitespace-nowrap text-[10px] font-medium uppercase tracking-[0.2em]">
+                                    <h3 className="whitespace-nowrap text-sm font-medium uppercase tracking-[0.2em]">
                                         Send a message
                                     </h3>
                                     <span className="h-px w-8 bg-[#C9B48E]" />
@@ -143,7 +143,7 @@ information, or wish to reserve a session, please feel free to reach out.
                                         placeholder="Your Name"
                                         aria-label="Your name"
                                         required
-                                        className="w-full border border-transparent bg-[#FAF5EC] px-3 py-2 text-xs outline-none placeholder:text-[#928879] focus:border-[#A8875A]"
+                                        className="w-full border border-transparent bg-[#FAF5EC] px-3 py-2 text-sm outline-none placeholder:text-[#928879] focus:border-[#A8875A]"
                                     />
 
                                     <input
@@ -152,7 +152,7 @@ information, or wish to reserve a session, please feel free to reach out.
                                         placeholder="Your Email"
                                         aria-label="Your email"
                                         required
-                                        className="w-full border border-transparent bg-[#FAF5EC] px-3 py-2 text-xs outline-none placeholder:text-[#928879] focus:border-[#A8875A]"
+                                        className="w-full border border-transparent bg-[#FAF5EC] px-3 py-2 text-sm outline-none placeholder:text-[#928879] focus:border-[#A8875A]"
                                     />
 
                                     <input
@@ -160,7 +160,7 @@ information, or wish to reserve a session, please feel free to reach out.
                                         name="phone"
                                         placeholder="Your Phone Number (Optional)"
                                         aria-label="Your phone number (optional)"
-                                        className="w-full border border-transparent bg-[#FAF5EC] px-3 py-2 text-xs outline-none placeholder:text-[#928879] focus:border-[#A8875A]"
+                                        className="w-full border border-transparent bg-[#FAF5EC] px-3 py-2 text-sm outline-none placeholder:text-[#928879] focus:border-[#A8875A]"
                                     />
 
                                     <textarea
@@ -169,13 +169,13 @@ information, or wish to reserve a session, please feel free to reach out.
                                         aria-label="Your message"
                                         required
                                         rows={4}
-                                        className="w-full resize-y border border-transparent bg-[#FAF5EC] px-3 py-2 text-xs outline-none placeholder:text-[#928879] focus:border-[#A8875A]"
+                                        className="w-full resize-y border border-transparent bg-[#FAF5EC] px-3 py-2 text-sm outline-none placeholder:text-[#928879] focus:border-[#A8875A]"
                                     />
                                 </div>
 
                                 <Button
                                     type="submit"
-                                    className="mt-3 inline-flex items-center gap-3 rounded-full bg-[#19352C] px-5 py-2.5 font-cormorant text-xs text-[#F5EFE4] transition-colors hover:bg-[#29483D]"
+                                    className="mt-3 inline-flex items-center gap-3 rounded-full bg-[#19352C] px-5 py-2.5 font-cormorant text-sm text-[#F5EFE4] transition-colors hover:bg-[#29483D]"
                                 >
                                     Send Message
                                     <ArrowRight size={14} strokeWidth={1.3} />

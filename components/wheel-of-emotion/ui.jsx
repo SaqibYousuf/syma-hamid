@@ -10,7 +10,7 @@ export function ModalHeader({ onBack, onClose, backTone = "dark" }) {
         type="button"
         onClick={onBack}
         className={cn(
-          "cursor-pointer inline-flex items-center gap-1.5 rounded-sm font-serif text-[15px] outline-none transition-opacity hover:opacity-70 focus-visible:ring-2 focus-visible:ring-[#C9A46A]",
+          "cursor-pointer inline-flex items-center gap-1.5 rounded-sm font-serif text-base outline-none transition-opacity hover:opacity-70 focus-visible:ring-2 focus-visible:ring-[#C9A46A]",
           backTone === "light" ? "text-[#F4EFE6]" : "text-[#2B2F2A]",
         )}
       >
@@ -20,7 +20,7 @@ export function ModalHeader({ onBack, onClose, backTone = "dark" }) {
       <button
         type="button"
         onClick={onClose}
-        className="cursor-pointer inline-flex items-center gap-1.5 rounded-sm font-serif text-[15px] text-[#2B2F2A] outline-none transition-opacity hover:opacity-70 focus-visible:ring-2 focus-visible:ring-[#C9A46A]"
+        className="cursor-pointer inline-flex items-center gap-1.5 rounded-sm font-serif text-base text-[#2B2F2A] outline-none transition-opacity hover:opacity-70 focus-visible:ring-2 focus-visible:ring-[#C9A46A]"
       >
         <X className="size-3.5" strokeWidth={1.75} />
         Close
@@ -69,7 +69,7 @@ export function Title({ children, className }) {
 
 export function Subtitle({ children, className }) {
   return (
-    <p className={cn("mt-1.5 text-[12.5px] italic text-[#3A3D37]", className)}>
+    <p className={cn("mt-1.5 text-base italic text-[#3A3D37]", className)}>
       {children}
     </p>
   );
@@ -84,7 +84,7 @@ export function OptionPill({ label, selected, onClick }) {
       aria-checked={selected}
       onClick={onClick}
       className={cn(
-        "flex min-h-9 w-full items-center cursor-pointer gap-2.5 rounded-full border px-3.5 py-2 text-left text-[12.5px] leading-snug transition-colors",
+        "flex min-h-9 w-full items-center cursor-pointer gap-2.5 rounded-full border px-3.5 py-2 text-left text-base leading-snug transition-colors",
         selected
           ? "border-[#1F2E25] bg-[#1F2E25]/6 text-[#1F2E25]"
           : "border-[#E2D8C6] bg-[#FBF8F2]/60 text-[#3A3D37] hover:border-[#CDBFA7] hover:bg-[#FBF8F2]",

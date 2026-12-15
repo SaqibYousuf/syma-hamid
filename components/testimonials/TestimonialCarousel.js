@@ -171,7 +171,7 @@ function Author({ t }) {
       <div className="mb-3 h-0.5 w-16 bg-[#A67539]" />
       <p className="font-cormorant text-lg font-semibold leading-tight text-[#223329]">
         {t.name}
-        <span className="ml-2 font-avenir text-xs font-normal text-[#223329]/60">{meta(t)}</span>
+        <span className="ml-2 font-avenir text-sm font-normal text-[#223329]/60">{meta(t)}</span>
       </p>
       <span className="mt-1 block font-avenir text-[10px] font-medium uppercase tracking-[0.15em] text-[#223329]/60">
         {t.type}
@@ -195,7 +195,7 @@ export default function TestimonialCarousel() {
                   <QuoteMark className="mb-4" />
 
                   {/* Same number of lines on every card keeps heights equal */}
-                  <blockquote className="line-clamp-6 whitespace-pre-line font-avenir text-sm leading-relaxed text-[#223329]/90">
+                  <blockquote className="line-clamp-6 whitespace-pre-line font-avenir text-base leading-relaxed text-[#223329]/90">
                     {t.text}
                   </blockquote>
 
@@ -203,7 +203,7 @@ export default function TestimonialCarousel() {
                     <button
                       type="button"
                       onClick={() => setActive(t)}
-                      className="mt-2 w-fit font-avenir text-xs font-medium text-[#A67539] underline-offset-4 hover:underline"
+                      className="mt-2 w-fit font-avenir text-sm font-medium text-[#A67539] underline-offset-4 hover:underline"
                     >
                       Read full story
                     </button>
@@ -230,7 +230,7 @@ export default function TestimonialCarousel() {
               <QuoteMark />
               <DialogTitle className="sr-only">Testimonial from {active.name}</DialogTitle>
               <DialogDescription asChild>
-                <div className="space-y-4 font-avenir text-[15px] leading-7 text-[#223329]/90">
+                <div className="space-y-4 font-avenir text-base leading-7 text-[#223329]/90">
                   {active.text.split("\n\n").map((para, i) => (
                     <p key={i}>{para}</p>
                   ))}

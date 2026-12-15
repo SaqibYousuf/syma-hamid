@@ -71,7 +71,7 @@ export default function OrderActions({ order }) {
             <Icon className="h-4 w-4" /> {label}
           </Button>
         ))}
-        <p className="text-xs text-[#8A8478]">Awaiting-payment and confirmed orders hold seats. Cancelled orders don’t.</p>
+        <p className="text-sm text-[#8A8478]">Awaiting-payment and confirmed orders hold seats. Cancelled orders don’t.</p>
       </Card>
 
       <Card className="space-y-3 p-5">

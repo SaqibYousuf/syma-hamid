@@ -107,7 +107,7 @@ export default function AssessmentsTable({ initial }) {
                   {a.is_published ? <Badge tone="green">Published</Badge> : <Badge tone="amber">Draft</Badge>}
                   {a.is_published && a.question_count === 0 && <Badge>Shows as “Coming soon”</Badge>}
                 </div>
-                <p className="mt-1 text-xs text-[#8A8478]">
+                <p className="mt-1 text-sm text-[#8A8478]">
                   {a.question_count} questions · {a.profile_count} result profiles ·{" "}
                   <Link href={`/admin/results?assessment=${a.id}`} className="hover:underline">
                     {a.submission_count} results

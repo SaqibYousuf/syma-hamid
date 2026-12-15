@@ -56,7 +56,7 @@ export default function FaqAccordion({ items, defaultOpen = null }) {
                                 }`}
                         >
                             <div className="overflow-hidden">
-                                <div className="space-y-3 pb-6 pl-[4.3rem] pr-10 text-[15px] leading-7 text-[#575147] sm:pl-[5.8rem] sm:pr-14">
+                                <div className="space-y-3 pb-6 pl-[4.3rem] pr-10 text-base leading-7 text-[#575147] sm:pl-[5.8rem] sm:pr-14">
                                     {item.a.map((p) => (
                                         <p key={p}>{p}</p>
                                     ))}

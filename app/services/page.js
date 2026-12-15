@@ -13,7 +13,7 @@ export default function ServicesPage() {
       <ServicesHero />
       <TherapyCounsellingSection />
       <TherapeuticApproaches />
-      <InnerAlchemyBanner />
+      {/* <InnerAlchemyBanner /> */}
       {/* <AppointmentCTA /> */}
     </main>
   );

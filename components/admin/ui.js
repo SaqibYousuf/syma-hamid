@@ -38,7 +38,7 @@ const btnVariants = {
 export function Button({ variant = "primary", size = "md", loading, className, children, href, ...props }) {
   const classes = cx(
     "inline-flex cursor-pointer items-center justify-center gap-2 rounded-xl font-medium transition-colors disabled:cursor-not-allowed focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#A67539]/50",
-    size === "sm" ? "h-8 px-3 text-xs" : "h-10 px-4 text-sm",
+    size === "sm" ? "h-8 px-3 text-sm" : "h-10 px-4 text-sm",
     btnVariants[variant],
     className
   );
@@ -60,9 +60,9 @@ export function Button({ variant = "primary", size = "md", loading, className, c
 export function Field({ label, hint, children, className }) {
   return (
     <label className={cx("block", className)}>
-      <span className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-[#5C574F]">{label}</span>
+      <span className="mb-1.5 block text-sm font-semibold uppercase tracking-wider text-[#5C574F]">{label}</span>
       {children}
-      {hint && <span className="mt-1 block text-xs text-[#8A8478]">{hint}</span>}
+      {hint && <span className="mt-1 block text-sm text-[#8A8478]">{hint}</span>}
     </label>
   );
 }
@@ -93,7 +93,7 @@ export function Badge({ tone = "neutral", children }) {
     amber: "bg-amber-50 text-amber-700 ring-1 ring-amber-200",
     gold: "bg-[#A67539]/10 text-[#8F642F]",
   };
-  return <span className={cx("inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-medium", tones[tone])}>{children}</span>;
+  return <span className={cx("inline-flex items-center rounded-full px-2.5 py-0.5 text-sm font-medium", tones[tone])}>{children}</span>;
 }
 
 export function Alert({ tone = "error", children }) {

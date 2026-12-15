@@ -11,7 +11,7 @@ function Stat({ icon: Icon, label, value }) {
   return (
     <Card className="p-5">
       <div className="flex items-center justify-between">
-        <span className="text-xs font-semibold uppercase tracking-wider text-[#8A8478]">{label}</span>
+        <span className="text-sm font-semibold uppercase tracking-wider text-[#8A8478]">{label}</span>
         <span className="flex h-9 w-9 items-center justify-center rounded-full bg-[#A67539]/10 text-[#A67539]">
           <Icon className="h-4 w-4" />
         </span>
@@ -55,11 +55,11 @@ export default async function AdminDashboard() {
                   <Link href={`/admin/results/${r.id}`} className="flex items-center justify-between gap-4 px-5 py-3 transition-colors hover:bg-[#FBF8F3]">
                     <div className="min-w-0">
                       <p className="truncate text-sm font-semibold">{r.name}</p>
-                      <p className="truncate text-xs text-[#8A8478]">{r.assessment_title}</p>
+                      <p className="truncate text-sm text-[#8A8478]">{r.assessment_title}</p>
                     </div>
                     <div className="shrink-0 text-right">
                       <p className="text-sm font-medium text-[#A67539]">{r.result_profile_title || "—"}</p>
-                      <p className="text-xs text-[#8A8478]">{formatDate(r.created_at)}</p>
+                      <p className="text-sm text-[#8A8478]">{formatDate(r.created_at)}</p>
                     </div>
                   </Link>
                 </li>
@@ -74,7 +74,7 @@ export default async function AdminDashboard() {
             <ul className="space-y-3">
               {perAssessment.map((a) => (
                 <li key={a.id}>
-                  <div className="mb-1 flex justify-between gap-3 text-xs">
+                  <div className="mb-1 flex justify-between gap-3 text-sm">
                     <span className="truncate text-[#5C574F]">{a.title}</span>
                     <span className="font-semibold">{a.total}</span>
                   </div>
@@ -91,7 +91,7 @@ export default async function AdminDashboard() {
               <ul className="space-y-3">
                 {profileBreakdown.map((p) => (
                   <li key={p.title}>
-                    <div className="mb-1 flex justify-between gap-3 text-xs">
+                    <div className="mb-1 flex justify-between gap-3 text-sm">
                       <span className="truncate text-[#5C574F]">{p.title}</span>
                       <span className="font-semibold">{p.total}</span>
                     </div>

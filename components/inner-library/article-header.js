@@ -47,12 +47,12 @@ export default function ArticleHeader({ article }) {
           </div>
           <h1 className="mt-2 max-w-[640px] font-cormorant text-[42px] font-medium leading-[1.02] text-[#1F160F] sm:text-[56px] xl:text-[64px]">{article.title}</h1>
           <p className="mt-4 max-w-[620px] font-cormorant text-[22px] leading-[1.3] text-[#4A3F35] sm:text-[24px]">{article.subtitle}</p>
-          <p className="mt-3 font-avenir text-[11px] font-semibold uppercase tracking-[2.5px] text-[#8A6A45]">
+          {/* <p className="mt-3 font-avenir text-[11px] font-semibold uppercase tracking-[2.5px] text-[#8A6A45]">
             Dr. Syma Hamid <span className="mx-2 text-[#CDB592]">|</span>
             <time dateTime={article.date}>{formatDate(article.date)}</time>
             <span className="mx-2 text-[#CDB592]">|</span>
             {article.readTime}
-          </p>
+          </p> */}
         </div>
 
         <div className="flex flex-col gap-6">

@@ -44,7 +44,7 @@ function SectionHeader({ step, onBack, onReset }) {
           type="button"
           onClick={onBack}
           className={cn(
-            "inline-flex cursor-pointer items-center gap-1.5 rounded-sm font-serif text-[15px] outline-none transition-opacity hover:opacity-70 focus-visible:ring-2 focus-visible:ring-[#C9A46A]",
+            "inline-flex cursor-pointer items-center gap-1.5 rounded-sm font-serif text-base outline-none transition-opacity hover:opacity-70 focus-visible:ring-2 focus-visible:ring-[#C9A46A]",
             tone,
           )}
         >
@@ -58,7 +58,7 @@ function SectionHeader({ step, onBack, onReset }) {
         <button
           type="button"
           onClick={onReset}
-          className="inline-flex cursor-pointer items-center gap-1.5 rounded-sm font-serif text-[15px] text-[#2B2F2A] outline-none transition-opacity hover:opacity-70 focus-visible:ring-2 focus-visible:ring-[#C9A46A]"
+          className="inline-flex cursor-pointer items-center gap-1.5 rounded-sm font-serif text-base text-[#2B2F2A] outline-none transition-opacity hover:opacity-70 focus-visible:ring-2 focus-visible:ring-[#C9A46A]"
         >
           <RotateCcw className="size-3.5" strokeWidth={1.75} />
           Start over
@@ -173,8 +173,7 @@ export function EmotionalWheelSection({ wheel = null }) {
   };
 
   return (
-    <section id="explore" className="w-full scroll-mt-6 bg-[#FBF8F3]">
-      <Container className="py-12 lg:py-16 xl:py-20">
+    <section id="explore" className="w-full  bg-[#FBF8F3]">
         {!available ? (
           <p className="mx-auto w-full rounded-xl bg-white/70 px-4 py-3 text-center font-avenir text-sm text-[#1C2E22]">
             The Wheel of Emotions is being updated. Please check back soon.
@@ -195,6 +194,8 @@ export function EmotionalWheelSection({ wheel = null }) {
               ref={cardRef}
               className="relative flex w-full flex-col overflow-hidden rounded-2xl border border-[#E6DCCB] bg-[#F4EFE6] text-[#2B2F2A] shadow-xl "
             >
+      <Container className="py-0 px-0 ">
+
               {/* background art */}
               <Image
                 src={step === 5 ? EW_IMAGES.rock : EW_IMAGES.mist}
@@ -266,10 +267,11 @@ export function EmotionalWheelSection({ wheel = null }) {
                   />
                 )}
               </div>
+      </Container>
+
             </div>
           </div>
         )}
-      </Container>
     </section>
   );
 }

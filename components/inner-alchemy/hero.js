@@ -16,10 +16,10 @@ function Hero() {
       <div className="absolute inset-0 bg-[#FBF8F3]/55 lg:hidden" />
       <div className="relative flex w-full max-w-[752px] flex-col items-start gap-4 py-6 sm:gap-[22px] lg:mr-[22%] lg:max-w-[600px] xl:mr-0 xl:max-w-[752px]">
         {/* <p className="font-avenir text-sm font-medium uppercase leading-[100%] tracking-[2px] text-[#1C2E22] sm:text-lg sm:tracking-[3px] xl:text-[22px]">the signature experience</p> */}
-        <h1 className=" font-cormorant text-3xl text-[#1c2e22] font-semibold leading-[1.05] capitalize sm:text-5xl lg:text-[80px] lg:leading-21 xl:text-[94px] xl:leading-[84px]">
+        <h1 className="font-cormorant text-3xl text-[#1c2e22] font-semibold leading-[1.05] capitalize sm:text-5xl lg:text-[80px] lg:leading-21">
           inner alchemy sessions
         </h1>
-        <p className="font-avenir text-[20px] font-medium leading-9 tracking-normal text-[#1c2e22]">Real change begins within</p>
+        {/* <p className="font-avenir text-[20px] font-medium leading-9 tracking-normal text-[#1c2e22]">Real change begins within</p> */}
         <div className="flex items-center gap-4 sm:gap-5">
           <div className={goldLine} />
           <StarIcon />

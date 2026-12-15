@@ -13,7 +13,7 @@ export const IL = {
 };
 
 export const goldButton =
-  "inline-flex items-center justify-center gap-3 bg-gradient-to-b from-[#E2BC85] to-[#C99A5B] px-6 py-3 font-avenir text-xs font-semibold uppercase tracking-[2.5px] text-[#2B2118] shadow-[0_6px_16px_-8px_rgba(80,50,15,0.6)] transition hover:from-[#D9AF74] hover:to-[#B9884A]";
+  "inline-flex items-center justify-center gap-3 bg-gradient-to-b from-[#E2BC85] to-[#C99A5B] px-6 py-3 font-avenir text-sm font-semibold uppercase tracking-[2.5px] text-[#2B2118] shadow-[0_6px_16px_-8px_rgba(80,50,15,0.6)] transition hover:from-[#D9AF74] hover:to-[#B9884A]";
 
 export function Eyebrow({ children, className = "" }) {
   return <p className={`font-avenir text-[11px] font-semibold uppercase tracking-[3px] text-[#8A6A45] ${className}`}>{children}</p>;

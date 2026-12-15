@@ -27,10 +27,10 @@ function NextButton({ disabled, onClick }) {
 export function StepChooseEmotion({ emotions, quote, selectedId, onSelect }) {
   return (
     <div className="relative z-10 flex min-h-0 flex-1">
-      <div className="flex min-w-0 flex-1 flex-col overflow-y-auto px-6 pb-6 sm:px-10">
-        <Eyebrow>The Wheel of Emotions</Eyebrow>
-        <Title className="mt-1.5">Where are you emotionally <br/> right now?</Title>
-        <p className="mt-2 max-w-75 text-[12px] leading-relaxed text-[#4A4D46]">
+      <div className="flex min-w-0 flex-1 flex-col items-center overflow-y-auto px-3 pb-6 sm:px-10">
+        {/* <Eyebrow>The Wheel of Emotions</Eyebrow> */}
+        <Title className="mt-1.5 text-center">Where are you emotionally right now?</Title>
+        <p className="mt-2 max-w-75 text-base text-center leading-relaxed text-[#4A4D46]">
           Select the emotion that feels most familiar right now. Take your time you can
 explore others whenever you're ready.
         </p>
@@ -66,7 +66,7 @@ export function StepChooseFeeling({ emotion, selectedIds, onToggle, onNext }) {
       <Title className="mt-3">{emotion.label}</Title>
       <Subtitle>{emotion.description}</Subtitle>
 
-      <p className="mt-7 text-[13px] text-[#2B2F2A]">
+      <p className="mt-7 text-base text-[#2B2F2A]">
         {emotion.prompt ?? "Explore what feels closest to you:"}
       </p>
       <div

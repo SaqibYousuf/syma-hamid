@@ -18,8 +18,6 @@ function Experience() {
                 </h2>
                 <p className="font-avenir text-base font-normal leading-[1.45] text-[#1C2E22] sm:text-xl xl:text-[25px] xl:leading-[120%]">
                   Inner Alchemy is the process of turning inner patterns into conscious choice.
-                  <br />
-                  <br />
                   It is about understanding what lies beneath the surface, your emotional patterns, beliefs, reactions and protective strategies, and transforming that awareness into meaningful change.
                 </p>
                 <div className="h-[1px] w-[150px] border-[0.68px] border-solid [border-image-source:linear-gradient(90deg,#A67539_27.53%,rgba(166,117,57,0.2)_63.76%,rgba(166,117,57,0.5)_100%)] [border-image-slice:1]" />

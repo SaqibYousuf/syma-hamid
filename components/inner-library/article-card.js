@@ -24,7 +24,7 @@ export default function ArticleCard({ article }) {
           {article.title}
         </Link>
       </h3>
-      <p className="mt-2 font-avenir text-[15px] leading-[1.6] text-[#6A5B4C]">{article.excerpt}</p>
+      <p className="mt-2 font-avenir text-base leading-[1.6] text-[#6A5B4C]">{article.excerpt}</p>
       <Link
         href={href}
         className="mt-3 inline-flex w-fit items-center gap-2 font-cormorant text-[19px] font-semibold text-[#A67539] transition-colors hover:text-[#7A5226]"

@@ -17,10 +17,10 @@ export default function ReflectionBox({ reflection, image }) {
         <h2 id="reflection-title" className="font-cormorant text-[28px] font-medium leading-tight text-[#2B2118]">
           {reflection.title}
         </h2>
-        <p className="mt-1.5 font-avenir text-[15px] leading-[1.6] text-[#4A3F35]">{reflection.intro}</p>
+        <p className="mt-1.5 font-avenir text-base leading-[1.6] text-[#4A3F35]">{reflection.intro}</p>
         <ul className="mt-4 space-y-2">
           {reflection.questions.map((q) => (
-            <li key={q} className="flex items-start gap-3 font-avenir text-[15px] leading-[1.55] text-[#4A3F35]">
+            <li key={q} className="flex items-start gap-3 font-avenir text-base leading-[1.55] text-[#4A3F35]">
               <StarBullet className="mt-[6px]" />
               <span>{q}</span>
             </li>
